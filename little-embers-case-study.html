@@ -5,225 +5,102 @@
     <meta name="author" content="Sebastian Meza-Torres" />
     <meta
       name="keywords"
-      content="Case Study, Menu, Research, Direction, Problems."
+      content="Little Embers Café, Case Study, UX Design, Front-End Development, HTML, CSS, JavaScript, Portfolio."
     />
     <meta
       name="description"
-      content="A case study on designing and building Little Embers Café, a mobile-first coffee shop website built with HTML, CSS, and JavaScript."
+      content="Case study for Little Embers Café, a five-page coffee shop website I designed and built with HTML, CSS, and JavaScript for my ASU senior capstone."
     />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Embers Café Case Study - Sebastian Meza-Torres</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lato:wght@300;400;700&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap"
     />
-    <link rel="stylesheet" href="css/case-studies.css" />
-    <title>Little Embers Café - Case Study | Sebastian Meza-Torres</title>
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to Main Content</a>
+    <a class="skip-link" href="#main">Skip to Content</a>
+    <div class="scroll-progress" id="scrollProgress"></div>
 
     <header class="site-header">
-      <div class="wrap-site-header">
-        <p class="back-link"><a href="#">&larr; Sebastian Meza-Torres</a></p>
-        <nav aria-label="Case study sections">
-          <ul class="section-nav">
-            <li><a href="#problem">Problem</a></li>
-            <li><a href="#design">Design</a></li>
-            <li><a href="#build">Build</a></li>
-            <li><a href="#refine">Test &amp; Refine</a></li>
-            <li><a href="#performance">Performance</a></li>
-            <li><a href="#outcome">Outcome</a></li>
-          </ul>
+      <div class="wrap header-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Sebastian Meza-Torres, home"
+        >
+          <span class="logo-bracket">&lt;</span>SMT<span class="logo-bracket"
+            >/&gt;</span
+          >
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+        >
+          <span class="visually-hidden">Menu</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <svg
+            class="icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+            ></path>
+          </svg>
+          <svg
+            class="icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+          <ol>
+            <li>
+              <a href="about.html"><span class="nav-index">01</span>About</a>
+            </li>
+            <li>
+              <a href="index.html#work"
+                ><span class="nav-index">02</span>Work</a
+              >
+            </li>
+            <li>
+              <a href="contact.html"
+                ><span class="nav-index">03</span>Contact</a
+              >
+            </li>
+          </ol>
         </nav>
       </div>
     </header>
-
-    <main id="main-content">
-      <section class="hero">
-        <div class="wrap">
-          <p class="hero-eyebrow">
-            Case study &middot; Front-End Web Development
-          </p>
-          <h1 class="hero-title">
-            Little Embers Café:
-            <em class="hero-title-accent"
-              >designing a calmer way to browse a coffee menu</em
-            >
-          </h1>
-          <p class="hero-dek">
-            A five-page, fully responsive café website built solo with HTML,
-            CSS, and JavaScript - solving a real usability problem (cluttered,
-            image-heavy café menus) for a fictional coffee shop.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-solid" href="#design">View the Moodboard</a>
-            <a
-              class="btn btn-outline"
-              href="https://www.figma.com/design/JF5LCjE3NCLzB8Scv8gt2N/Meza-Torres_GIT-480_Assignment-3_Wireframe?node-id=0-1&amp;t=7qHZ2YfVBRusinnN-1"
-              target="_blank"
-              rel="noopener"
-              >View Wireframes on Figma</a
-            >
-          </div>
-        </div>
-        <div class="stat-bar">
-          <div class="wrap stat-bar-inner">
-            <div class="stat">
-              <h2 class="stat-label">Role</h2>
-              <p class="stat-value">Sole Designer and Developer</p>
-            </div>
-            <div class="stat">
-              <h2 class="stat-label">Timeline</h2>
-              <p class="stat-value">5-week course sprint</p>
-            </div>
-            <div class="stat">
-              <h2 class="stat-label">Tech Stack</h2>
-              <p class="stat-value">HTML / CSS / JS</p>
-            </div>
-            <div class="stat">
-              <h2 class="stat-label">Pages Shipped</h2>
-              <p class="stat-value">5</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <article class="case-body">
-        <section
-          class="section section-split"
-          id="problem"
-          aria-labelledby="problem-heading"
-        >
-          <div class="wrap split">
-            <div class="split-main">
-              <h2 id="problem-heading">The Problem</h2>
-              <p>
-                Most café customers discover a shop on social media before they
-                ever walk in, but the websites they land on work against that.
-                Menus are buried in photo carousels instead of a structured
-                text, and there's no fast way to answer "what do they have, and
-                what does it cost?"
-              </p>
-              <p>
-                The brief: design a coffee shop website that treats the menu as
-                the core product, organized, scannable, and easy to filter,
-                while still feeling warm and handcrafted rather than
-                transactional.
-              </p>
-            </div>
-            <aside class="split-side">
-              <div class="side-card">
-                <h3>Why This Concept</h3>
-                <p>
-                  Little Embers was chosen over two other concepts because it
-                  paired a real usability problem with room to demonstrate
-                  responsive layout, JavaScript interaction, and a full
-                  multi-page navigation system plus a flexible scope that could
-                  absorb an optional gift card page without derailing the
-                  timeline.
-                </p>
-              </div>
-            </aside>
-          </div>
-        </section>
-
-        <section
-          class="section"
-          id="research"
-          aria-labelledby="research-heading"
-        >
-          <div class="wrap section-narrow">
-            <h2 id="research-heading">Research &amp; Planning</h2>
-            <p>
-              Since Little Embers isn't a real café, I couldn't interview actual
-              customers, so I leaned on secondary research instead: studying
-              real café sites like Tierra Mia Coffee, reading small-business
-              owners debate whether a website is even worth it on Reddit, and
-              pulling structural guidance from industry write-ups on what makes
-              a coffee shop site convert.
-            </p>
-            <p>
-              That research shaped a two-milestone plan: the first two weeks for
-              scope, UX research, and visual direction; the following three
-              weeks for building and testing the core pages. The gift card page
-              was flagged early as a cut candidate if time ran short, it ended
-              up making the final build.
-            </p>
-          </div>
-        </section>
-
-        <section
-          class="section section-tinted"
-          id="design"
-          aria-labelledby="design-heading"
-        >
-          <div class="wrap section-narrow">
-            <h2 id="design-heading">Design Process</h2>
-            <p>
-              I wireframed all four core pages at medium fidelity before
-              touching color or type, then explored two full moodboard
-              directions before committing to one. Here's both, side by side.
-            </p>
-          </div>
-
-          <div class="wrap">
-            <div class="moodboard-grid">
-              <article class="moodboard-card moodboard-card-gentle">
-                <div class="moodboard-card-images">
-                  <img
-                    src="https://images.unsplash.com/photo-1705255620917-fcc1300ca0fa?fm=jpg&amp;q=60&amp;w=800&amp;auto=format&amp;fit=crop"
-                    alt="Warm café window at night with a glowing COFFEE sign."
-                    loading="lazy"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1760687510681-2f0cdd1f1ebb?fm=jpg&amp;q=60&amp;w=800&amp;auto=format&amp;fit=crop"
-                    alt="Latte art in a rustic ceramic cup on a wooden table."
-                    loading="lazy"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1518057111178-44a106bad636?fm=jpg&amp;q=60&amp;w=800&amp;auto=format&amp;fit=crop"
-                    alt="A hand holding a steaming white ceramic mug outdoors."
-                    loading="lazy"
-                  />
-                  <img
-                    src="https://images.unsplash.com/photo-1551727609-1f89c019b5ca?fm=jpg&amp;q=60&amp;w=800&amp;auto=format&amp;fit=crop"
-                    alt="A white ceramic cup of espresso on a marble café table."
-                    loading="lazy"
-                  />
-                </div>
-                <div class="moodboard-card-body">
-                  <p class="moodboard-card-eyebrow">First Direction</p>
-                  <h3>A Gentle Start</h3>
-                  <p class="moodboard-card-desc">
-                    Warm tones, soft lighting, and calm coffee moments designed
-                    to ease users into their day.
-                  </p>
-                  <ul class="swatch-row">
-                    <li class="swatch-chip">
-                      <span>Warm Espresso</span><span>#734212</span>
-                    </li>
-                    <li class="swatch-chip">
-                      <span>Latte Foam</span><span>#B4863F</span>
-                    </li>
-                    <li class="swatch-chip">
-                      <span>Dark Roast</span><span>#512COA</span>
-                    </li>
-                    <li class="swatch-chip">
-                      <span>Ceramic White</span><span>#F4F3FO</span>
-                    </li>
-                  </ul>
-                  <p class="moodboard-card-fonts">
-                    <strong>Playfair Display</strong> for headings, set against
-                    <strong>Lato</strong> for body copy, a serif-and-sans
-                    pairing chosen for a warm, elegant, still-readable feel.
-                  </p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </section>
-      </article>
-    </main>
   </body>
 </html>
