@@ -177,7 +177,189 @@
             </figure>
           </div>
         </div>
-      </article>
+      
+         <!-- Table of Contents -->
+        <nav class="case-toc" aria-label="Case study sections">
+          <div class="wrap">
+            <ol>
+              <li>
+                <a href="#overview"
+                  ><span class="nav-index">01</span>Overview</a
+                >
+              </li>
+              <li>
+                <a href="#design"><span class="nav-index">02</span>Design</a>
+              </li>
+              <li>
+                <a href="#structure"
+                  ><span class="nav-index">03</span>Structure</a
+                >
+              </li>
+              <li>
+                <a href="#build"><span class="nav-index">04</span>Build</a>
+              </li>
+              <li>
+                <a href="#challenges"
+                  ><span class="nav-index">05</span>Challenges</a
+                >
+              </li>
+              <li>
+                <a href="#results"
+                  ><span class="nav-index">06</span>Results</a
+                >
+              </li>
+            </ol>
+          </div>
+        </nav>
+
+        <!-- 01. Overview -->
+        <section
+          class="section case-section"
+          id="overview"
+          aria-labelledby="overviewHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="overviewHeading">
+              <span class="section-index">01.</span>Overview
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                Good Eats is a recipe website in the style of real food
+                publishers. I was handed the recipe content and a set of design
+                mockups, and my job was to turn them into a working page: write
+                the HTML and CSS myself, match the mockups at three screen
+                sizes, and publish it with GitHub Pages.
+              </p>
+              <p>
+                The page covers everything a home cook needs for street tacos:
+                quick actions to save, share, print, or jump to the recipe, a
+                details bar, ingredients, step-by-step directions, side dish
+                suggestions with ratings, and an author footer.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Project Goals</h3>
+              <ul class="case-list">
+                <li>
+                  <strong>Match the mockups.</strong> Rebuild the provided
+                  designs as closely as possible in code.
+                </li>
+                <li>
+                  <strong>Three breakpoints.</strong> Small, medium, and large
+                  layouts, written mobile-first.
+                </li>
+                <li>
+                  <strong>Semantic, valid HTML.</strong> Every piece of content
+                  in a meaningful tag, with no validation errors.
+                </li>
+                <li>
+                  <strong>HTML and CSS only.</strong> Typography, shapes, SVG
+                  icons, and transitions, with no JavaScript.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02. Design -->
+        <section
+          class="section section-alt case-section"
+          id="design"
+          aria-labelledby="designHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="designHeading">
+              <span class="section-index">02.</span>The Design
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The mockups set a bold, food-magazine look: tall Bebas Neue
+                headings, Montserrat for the recipe details, and a bright
+                orange accent for every icon and link.
+              </p>
+              <ul class="swatch-list" aria-label="Good Eats color palette">
+                <li>
+                  <span class="swatch swatch-eats-orange"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Orange</span
+                    ><code>#EB5428</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-eats-teal"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Teal</span
+                    ><code>#7ABFBF</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-eats-gold"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Gold</span
+                    ><code>#E8AD0C</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-eats-black"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Black</span
+                    ><code>#000000</code></span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Three Breakpoints</h3>
+              <p>
+                The layout starts as a single column on small screens, opens
+                up to two columns at 768px, and becomes a full desktop layout
+                at 1280px.
+              </p>
+            </div>
+
+            <div class="case-gallery case-gallery-thirds">
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/good-eats/breakpoint-small.webp"
+                  alt="Small screen layout with a Menu button, search bar, Street Tacos heading, a row of Save, Share, Print, and Jump to Recipe icons, and the taco photo"
+                  loading="lazy"
+                  width="414"
+                  height="896"
+                />
+                <figcaption>Small: single column</figcaption>
+              </figure>
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/good-eats/breakpoint-medium.webp"
+                  alt="Medium screen layout with the search bar beside the logo, a row of meal category links with round photos, the Street Tacos heading, action icons, and the taco photo"
+                  loading="lazy"
+                  width="768"
+                  height="1024"
+                />
+                <figcaption>Medium: category navigation opens up</figcaption>
+              </figure>
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/good-eats/breakpoint-large.webp"
+                  alt="Large screen layout with the full navigation bar, a centered search bar above the Street Tacos heading, a vertical action menu, the taco photo, the intro text, and a black details bar"
+                  loading="lazy"
+                  width="1280"
+                  height="1050"
+                />
+                <figcaption>Large: three-column header</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        
+
+
     </main>
+    <script src="js/index.js"></script>
   </body>
 </html>
