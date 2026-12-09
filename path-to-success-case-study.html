@@ -21,4 +21,167 @@
     />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to Content</a>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Sebastian Meza-Torres, home"
+        >
+          <span class="logo-bracket">&lt;</span>SMT<span class="logo-bracket"
+            >/&gt;</span
+          >
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+        >
+          <span class="visually-hidden">Menu</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <svg
+            class="icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+            ></path>
+          </svg>
+          <svg
+            class="icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+          <ol>
+            <li>
+              <a href="about.html"><span class="nav-index">01</span>About</a>
+            </li>
+            <li>
+              <a href="index.html#work"
+                ><span class="nav-index">02</span>Work</a
+              >
+            </li>
+            <li>
+              <a href="contact.html"
+                ><span class="nav-index">03</span>Contact</a
+              >
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+     <main id="main">
+      <article class="case-study" aria-labelledby="caseTitle">
+        <!-- Case Study Hero -->
+        <div class="case-hero">
+          <div class="wrap case-hero-inner">
+            <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+              <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#work">Work</a></li>
+                <li><span aria-current="page">Path to Success</span></li>
+              </ol>
+            </nav>
+
+            <div class="case-hero-copy reveal">
+              <p class="eyebrow">Service Site • Case Study</p>
+              <h1 class="case-title scramble" id="caseTitle">
+                Path to Success
+              </h1>
+              <p class="hero-lede">
+                A colorful, single-page website for a life-coaching business,
+                built from design mockups across four breakpoints with HTML and
+                CSS.
+              </p>
+              <div class="hero-actions">
+                <a
+                  class="btn btn-primary"
+                  href="https://sebmezator.github.io/path-to-success/"
+                  target="_blank"
+                  rel="noopener"
+                  >View Live Site<span class="visually-hidden">
+                    (opens in a new tab)</span
+                  ></a
+                >
+                <a
+                  class="btn btn-ghost"
+                  href="https://github.com/sebmezator/path-to-success"
+                  target="_blank"
+                  rel="noopener"
+                  >View Code<span class="visually-hidden">
+                    on GitHub (opens in a new tab)</span
+                  ></a
+                >
+              </div>
+            </div>
+
+            <dl class="facts-list reveal">
+              <div>
+                <dt>Role</dt>
+                <dd>Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>HTML, CSS, VS Code, GitHub Pages</dd>
+              </div>
+              <div>
+                <dt>Breakpoints</dt>
+                <dd>450px, 620px, 950px, 1280px</dd>
+              </div>
+              <div>
+                <dt>Page</dt>
+                <dd>Single-page service site</dd>
+              </div>
+            </dl>
+
+            <figure class="case-cover reveal">
+              <img
+                src="Images/path-to-success.webp"
+                alt="Path to Success life-coaching website showing service cards for one-on-one and group coaching"
+                width="800"
+                height="500"
+              />
+            </figure>
+          </div>
+        </div>
+
+        
+
+
+        <script src="js/index.js"></script>
+    </body>
 </html>
