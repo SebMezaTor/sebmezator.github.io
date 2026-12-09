@@ -177,8 +177,8 @@
             </figure>
           </div>
         </div>
-      
-         <!-- Table of Contents -->
+
+        <!-- Table of Contents -->
         <nav class="case-toc" aria-label="Case study sections">
           <div class="wrap">
             <ol>
@@ -204,9 +204,7 @@
                 >
               </li>
               <li>
-                <a href="#results"
-                  ><span class="nav-index">06</span>Results</a
-                >
+                <a href="#results"><span class="nav-index">06</span>Results</a>
               </li>
             </ol>
           </div>
@@ -277,8 +275,8 @@
             <div class="case-block reveal">
               <p>
                 The mockups set a bold, food-magazine look: tall Bebas Neue
-                headings, Montserrat for the recipe details, and a bright
-                orange accent for every icon and link.
+                headings, Montserrat for the recipe details, and a bright orange
+                accent for every icon and link.
               </p>
               <ul class="swatch-list" aria-label="Good Eats color palette">
                 <li>
@@ -315,9 +313,9 @@
             <div class="case-block reveal">
               <h3>Three Breakpoints</h3>
               <p>
-                The layout starts as a single column on small screens, opens
-                up to two columns at 768px, and becomes a full desktop layout
-                at 1280px.
+                The layout starts as a single column on small screens, opens up
+                to two columns at 768px, and becomes a full desktop layout at
+                1280px.
               </p>
             </div>
 
@@ -356,10 +354,302 @@
           </div>
         </section>
 
-        
+        <!-- 03. Structure -->
+        <section
+          class="section case-section"
+          id="structure"
+          aria-labelledby="structureHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="structureHeading">
+              <span class="section-index">03.</span>Semantic Structure
+            </h2>
 
+            <div class="case-block reveal">
+              <p>
+                Before writing any CSS, I wrapped every piece of content in the
+                tag that describes it and grouped related content into
+                sectioning elements. Then I ran the page through a validator to
+                catch errors and check the heading outline.
+              </p>
+              <ul class="case-list">
+                <li>
+                  <strong><code>&lt;header&gt;</code></strong> holds the title,
+                  the quick-action icons, the hero photo, and the intro.
+                </li>
+                <li>
+                  <strong><code>&lt;main&gt;</code></strong> holds three
+                  sections: Details, Ingredients, and Directions.
+                </li>
+                <li>
+                  <strong><code>&lt;dl&gt;</code></strong> pairs each detail
+                  label with its value, like Prep Time and 10 minutes.
+                </li>
+                <li>
+                  <strong
+                    ><code>&lt;ul&gt;</code> and <code>&lt;ol&gt;</code></strong
+                  >
+                  separate the unordered ingredients from the numbered
+                  directions.
+                </li>
+                <li>
+                  <strong><code>&lt;aside&gt;</code></strong> holds the side
+                  dish suggestions, since they support the recipe but aren't
+                  part of it.
+                </li>
+                <li>
+                  <strong
+                    ><code>&lt;nav&gt;</code> and
+                    <code>&lt;footer&gt;</code></strong
+                  >
+                  hold the meal categories and the author and social links.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
 
+        <!-- 04. Build -->
+        <section
+          class="section section-alt case-section"
+          id="build"
+          aria-labelledby="buildHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="buildHeading">
+              <span class="section-index">04.</span>The Build
+            </h2>
+
+            <div class="case-block reveal">
+              <h3>Key Features</h3>
+              <ul class="case-list">
+                <li>
+                  <strong>CSS-only menu.</strong> On small screens, a hidden
+                  checkbox and its label open and close the meal category menu,
+                  without any JavaScript.
+                </li>
+                <li>
+                  <strong>SVG icons.</strong> Inline SVGs for the logo, the
+                  Save, Share, Print, and Jump to Recipe actions, the star
+                  ratings, and the social links.
+                </li>
+                <li>
+                  <strong>Grid template areas.</strong> On large screens, the
+                  header becomes a named grid, with the title across the top and
+                  the action menu, photo, and intro side by side below it.
+                </li>
+                <li>
+                  <strong>Hover transitions.</strong> Icons, navigation links,
+                  and footer links change color smoothly on hover.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05. Challenges -->
+        <section
+          class="section case-section"
+          id="challenges"
+          aria-labelledby="challengesHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="challengesHeading">
+              <span class="section-index">05.</span>Challenges
+            </h2>
+
+            <div class="case-block reveal">
+              <h3>Centering the Search Bar</h3>
+              <p>
+                The mockup puts the search input and button in the middle of the
+                screen, right above the Street Tacos heading. At first, the
+                search bar kept hiding behind the navigation. I had to bring it
+                forward with <code>z-index</code>, then center it and keep it
+                lined up with the heading at every breakpoint.
+              </p>
+              <figure class="case-figure case-figure-narrow">
+                <img
+                  src="Images/good-eats/search-bar.webp"
+                  alt="Search input and orange search button centered above the Street Tacos heading"
+                  loading="lazy"
+                  width="840"
+                  height="260"
+                />
+                <figcaption>Search bar centered above the heading</figcaption>
+              </figure>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Stacking the Details in a Row</h3>
+              <p>
+                This was the hardest part of the page. The mockup shows the five
+                details side by side, with each label sitting on top of its
+                value. I got them into a row, but the labels and values kept
+                lining up next to each other. The fix turned out to be small:
+                making each <code>&lt;dl&gt;</code> and its
+                <code>&lt;dt&gt;</code> and <code>&lt;dd&gt;</code> display as
+                blocks inside a flexbox row, so each pair stacks on its own.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/good-eats/details-row.webp"
+                  alt="Black details bar with Prep Time, Cook Time, Total Time, Author, and Servings in a row, each label stacked above its value"
+                  loading="lazy"
+                  width="1600"
+                  height="138"
+                />
+                <figcaption>
+                  Five label and value pairs, side by side
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Splitting the Footer</h3>
+              <p>
+                On large screens, the author's photo and name sit on the left
+                while the social links line up on the right. Getting the two
+                groups to sit apart, with the photo sized correctly and the
+                links spaced evenly, took a lot of trial and error with flexbox,
+                widths, and margins.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/good-eats/footer.webp"
+                  alt="Footer with the round author photo and name on the left and Facebook, Instagram, YouTube, and TikTok links on the right"
+                  loading="lazy"
+                  width="1600"
+                  height="544"
+                />
+                <figcaption>
+                  Author on the left, social links on the right
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06. Results -->
+        <section
+          class="section section-alt case-section"
+          id="results"
+          aria-labelledby="resultsHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="resultsHeading">
+              <span class="section-index">06.</span>Results &amp; Looking Back
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The finished page follows the mockups at all three breakpoints
+                and is live on GitHub Pages, built entirely with HTML and CSS.
+                It's one of my earlier projects, and looking back at it shows
+                how much my approach to layout has changed.
+              </p>
+            </div>
+
+            <ul class="case-cards reveal">
+              <li>
+                <h3>What I Learned</h3>
+                <p>
+                  Small display changes, like turning an element into a block,
+                  can fix problems that seem much bigger. Read the layout before
+                  adding more code.
+                </p>
+              </li>
+              <li>
+                <h3>What I'd Do Now</h3>
+                <p>
+                  Replace fixed pixel offsets with flexbox and grid alignment,
+                  so the layout adapts on its own instead of being nudged into
+                  place.
+                </p>
+              </li>
+              <li>
+                <h3>Next Improvements</h3>
+                <p>
+                  Reuse one SVG for the repeated star icons, and give each
+                  rating a text alternative like "4 out of 5 stars" for screen
+                  readers.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Case Study Footer -->
+        <div class="case-footer">
+          <div class="wrap">
+            <section class="case-credits" aria-labelledby="creditsHeading">
+              <h2 class="subsection-heading" id="creditsHeading">Credits</h2>
+              <ul>
+                <li>
+                  Recipe content, photography, and design mockups were provided.
+                  I wrote all of the HTML and CSS.
+                </li>
+                <li>
+                  Icons from
+                  <a
+                    href="https://tabler.io/icons"
+                    target="_blank"
+                    rel="noopener"
+                    >Tabler Icons<span class="visually-hidden">
+                      (opens in a new tab)</span
+                    ></a
+                  >.
+                </li>
+              </ul>
+            </section>
+
+            <nav class="case-pager" aria-label="Case study">
+              <a class="project-link" href="index.html#work"
+                ><span aria-hidden="true">&larr; </span>Back to All Work</a
+              >
+              <a class="project-link" href="saga-v-case-study.html"
+                >Next: Saga V<span aria-hidden="true"> &rarr;</span></a
+              >
+            </nav>
+          </div>
+        </div>
+      </article>
+
+      <!-- CTA -->
+      <section
+        class="section section-alt cta-band"
+        aria-labelledby="ctaHeading"
+      >
+        <div class="wrap cta-inner reveal">
+          <h2 class="cta-heading" id="ctaHeading">
+            Got a project or a role in mind?
+          </h2>
+          <p class="cta-text">
+            I'm looking for full-time front-end opportunities and always up for
+            a good project conversation.
+          </p>
+          <div class="hero-actions cta-actions">
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+            <a class="btn btn-ghost" href="Sebastian_Torres_Resume.pdf"
+              >Download Resume</a
+            >
+          </div>
+        </div>
+      </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>&copy; <span id="year"></span> Sebastian Meza-Torres</p>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Back to Top"
+    ></button>
+
     <script src="js/index.js"></script>
   </body>
 </html>

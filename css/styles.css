@@ -1646,3 +1646,56 @@ body.is-loaded {
     gap: 3rem;
   }
 }
+
+.case-cards .project-tag {
+  color: var(--brick);
+  margin-bottom: 0.5rem;
+}
+
+.swatch-saga-navy {
+  background: #1a2835;
+}
+
+.swatch-saga-gold {
+  background: #cfb384;
+}
+
+.swatch-saga-bronze {
+  background: #9c704d;
+}
+
+.swatch-saga-white {
+  background: #ffffff;
+}
+
+.case-gallery-thirds {
+  grid-template-columns: 1fr 1.5fr 2fr;
+}
+
+.swatch-eats-orange {
+  background: #eb5428;
+}
+
+.swatch-eats-teal {
+  background: #7abfbf;
+}
+
+.swatch-eats-gold {
+  background: #e8ad0c;
+}
+
+.swatch-eats-black {
+  background: #000000;
+}
+
+.case-gallery-thirds {
+  align-items: start;
+}
+
+.case-figure-narrow {
+  max-width: 34rem;
+}
+
+.case-block .case-figure {
+  margin-top: 1.5rem;
+}
