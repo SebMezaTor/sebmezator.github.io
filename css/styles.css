@@ -1751,3 +1751,44 @@ body.is-loaded {
 .swatch-farm-white {
   background: #ffffff;
 }
+
+.swatch-wl-yellow {
+  background: #f6d64a;
+}
+
+.swatch-wl-teal {
+  background: #55bcd5;
+}
+
+.swatch-wl-purple {
+  background: #9b26b0;
+}
+
+.swatch-wl-blue {
+  background: #499bd2;
+}
+
+.swatch-wl-dark-gray {
+  background: #222222;
+}
+
+.swatch-wl-light-gray {
+  background: #eaeaea;
+}
+
+.case-code {
+  margin-block: 1.25rem;
+  padding: 1.25rem;
+  background: var(--bone);
+  border: 2px solid var(--ink);
+  border-radius: 0.3rem;
+  overflow-x: auto;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.case-code code {
+  font-size: inherit;
+}
