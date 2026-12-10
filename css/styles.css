@@ -1699,3 +1699,39 @@ body.is-loaded {
 .case-block .case-figure {
   margin-top: 1.5rem;
 }
+
+.swatch-pts-teal {
+  background: #4ca7c0;
+}
+
+.swatch-pts-purple {
+  background: #484fb7;
+}
+
+.swatch-pts-lavender {
+  background: #6b8fe7;
+}
+
+.swatch-pts-yellow {
+  background: #e9bb57;
+}
+
+.swatch-pts-pink {
+  background: #d9526f;
+}
+
+.swatch-pts-dark-gray {
+  background: #1e1e1e;
+}
+
+.swatch-pts-white {
+  background: #ffffff;
+}
+
+.case-gallery-quarters {
+  align-items: start;
+}
+
+.case-gallery {
+  align-items: start;
+}
