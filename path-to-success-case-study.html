@@ -104,7 +104,7 @@
       </div>
     </header>
 
-     <main id="main">
+    <main id="main">
       <article class="case-study" aria-labelledby="caseTitle">
         <!-- Case Study Hero -->
         <div class="case-hero">
@@ -179,7 +179,7 @@
           </div>
         </div>
 
-         <!-- Table of Contents -->
+        <!-- Table of Contents -->
         <nav class="case-toc" aria-label="Case study sections">
           <div class="wrap">
             <ol>
@@ -209,15 +209,13 @@
                 >
               </li>
               <li>
-                <a href="#results"
-                  ><span class="nav-index">06</span>Results</a
-                >
+                <a href="#results"><span class="nav-index">06</span>Results</a>
               </li>
             </ol>
           </div>
         </nav>
 
-         <!-- 01. Overview -->
+        <!-- 01. Overview -->
         <section
           class="section case-section"
           id="overview"
@@ -231,11 +229,10 @@
             <div class="case-block reveal">
               <p>
                 Path to Success is a life-coaching business that offers four
-                kinds of support: one-on-one coaching, group coaching,
-                workshops and seminars, and online courses. The site needed to
-                present all of them on one page, so visitors could compare
-                services and prices at a glance and then book a free
-                consultation.
+                kinds of support: one-on-one coaching, group coaching, workshops
+                and seminars, and online courses. The site needed to present all
+                of them on one page, so visitors could compare services and
+                prices at a glance and then book a free consultation.
               </p>
               <p>
                 I was given the content, a set of design mockups, a style guide
@@ -253,9 +250,8 @@
                   layouts, fonts, and colors at every screen size.
                 </li>
                 <li>
-                  <strong>Easy to compare.</strong> Organize seven services
-                  into four clear categories, with pricing laid out the same
-                  way.
+                  <strong>Easy to compare.</strong> Organize seven services into
+                  four clear categories, with pricing laid out the same way.
                 </li>
                 <li>
                   <strong>Logical structure.</strong> Semantic, validated HTML
@@ -285,11 +281,14 @@
             <div class="case-block reveal">
               <p>
                 The style guide paired Kavoon, a rounded display font, for the
-                main headings with Inter for everything else. I stored all
-                seven brand colors as CSS custom properties, so every section
-                pulls from the same palette.
+                main headings with Inter for everything else. I stored all seven
+                brand colors as CSS custom properties, so every section pulls
+                from the same palette.
               </p>
-              <ul class="swatch-list" aria-label="Path to Success color palette">
+              <ul
+                class="swatch-list"
+                aria-label="Path to Success color palette"
+              >
                 <li>
                   <span class="swatch swatch-pts-teal"></span>
                   <span class="swatch-text"
@@ -344,7 +343,7 @@
           </div>
         </section>
 
-         <!-- 03. Structure -->
+        <!-- 03. Structure -->
         <section
           class="section case-section"
           id="structure"
@@ -360,8 +359,7 @@
                 Before styling anything, I organized the content into a clear
                 hierarchy and checked the heading outline with a validator. The
                 page runs from one <code>&lt;h1&gt;</code> down to
-                <code>&lt;h4&gt;</code> service names, without skipping a
-                level.
+                <code>&lt;h4&gt;</code> service names, without skipping a level.
               </p>
               <ul class="case-list">
                 <li>
@@ -376,8 +374,8 @@
                   content really is tabular data.
                 </li>
                 <li>
-                  <strong>Anchor navigation.</strong> The nav links jump to
-                  Our Services, Why Choose Us, Pricing, and Take the First Step
+                  <strong>Anchor navigation.</strong> The nav links jump to Our
+                  Services, Why Choose Us, Pricing, and Take the First Step
                   using section IDs.
                 </li>
                 <li>
@@ -391,7 +389,7 @@
           </div>
         </section>
 
-         <!-- 04. Breakpoints -->
+        <!-- 04. Breakpoints -->
         <section
           class="section section-alt case-section"
           id="breakpoints"
@@ -405,8 +403,8 @@
             <div class="case-block reveal">
               <p>
                 The CSS is mobile-first. Each breakpoint builds on the one
-                before it, mostly by changing grid columns and letting
-                headings span across them.
+                before it, mostly by changing grid columns and letting headings
+                span across them.
               </p>
             </div>
 
@@ -456,11 +454,11 @@
             <div class="case-block reveal">
               <h3>Color-Coded Tiles</h3>
               <p>
-                The four "Why Choose Us" reasons each get their own brand
-                color. Instead of adding a class to every item, I used
-                <code>:nth-child()</code> selectors to color them. They sit in
-                a two-by-two grid on small screens and switch to a single row
-                at 620px.
+                The four "Why Choose Us" reasons each get their own brand color.
+                Instead of adding a class to every item, I used
+                <code>:nth-child()</code> selectors to color them. They sit in a
+                two-by-two grid on small screens and switch to a single row at
+                620px.
               </p>
               <div class="case-gallery">
                 <figure class="case-figure">
@@ -488,10 +486,251 @@
           </div>
         </section>
 
+        <!-- 05. Challenges -->
+        <section
+          class="section case-section"
+          id="challenges"
+          aria-labelledby="challengesHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="challengesHeading">
+              <span class="section-index">05.</span>Challenges
+            </h2>
 
+            <div class="case-block reveal">
+              <h3>Tucking the Tagline Behind the Heading</h3>
+              <p>
+                In the mockup, the pink tagline banner sits partly hidden behind
+                the lavender Path to Success banner. Getting one element to tuck
+                under another took a while. I positioned the heading absolutely,
+                centered it with <code>left: 50%</code> and
+                <code>transform: translateX(-50%)</code>, and gave it a higher
+                <code>z-index</code> than the tagline. Then I added extra top
+                padding to the tagline so its text clears the heading. On small
+                screens, a <code>::before</code> pseudo-element shows a shorter
+                tagline, and the full sentence returns at 620px.
+              </p>
+              <div class="case-gallery">
+                <figure class="case-figure">
+                  <img
+                    src="Images/path-to-success/header-small.webp"
+                    alt="Small screen header with the lavender title banner overlapping a pink banner that reads Unlock your full potential"
+                    loading="lazy"
+                    width="900"
+                    height="470"
+                  />
+                  <figcaption>Small: short tagline</figcaption>
+                </figure>
+                <figure class="case-figure">
+                  <img
+                    src="Images/path-to-success/header-medium.webp"
+                    alt="Medium screen header with the full tagline, Unlock your full potential with personalized life coaching"
+                    loading="lazy"
+                    width="1240"
+                    height="470"
+                  />
+                  <figcaption>Medium: full tagline</figcaption>
+                </figure>
+              </div>
+            </div>
 
+            <div class="case-block reveal">
+              <h3>Navigation That Overlaps the Heading</h3>
+              <p>
+                At 950px, the navigation becomes a yellow tab pinned to the top
+                right corner, slightly overlapping the heading banner. I
+                positioned the list absolutely at <code>top: 0</code> and
+                <code>right: 0</code>, laid the four links out with a
+                four-column grid, and gave it the highest
+                <code>z-index</code> on the page so it stays on top of the
+                header layers. Below 950px, the links hide and a small "Menu"
+                tab takes their place.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/path-to-success/header-xl.webp"
+                  alt="Large screen header with a yellow navigation tab in the top right corner overlapping the lavender Path to Success banner"
+                  loading="lazy"
+                  width="1600"
+                  height="278"
+                />
+                <figcaption>Navigation tab overlapping the header</figcaption>
+              </figure>
+            </div>
 
+            <div class="case-block reveal">
+              <h3>Organizing the Service Cards</h3>
+              <p>
+                This took the most work. The four categories have different
+                numbers of cards: three, two, one, and one. An even grid would
+                leave gaps, so I changed the layout at each breakpoint. At
+                620px, each category becomes a two-column grid, and
+                <code>grid-column: 1 / 3</code> lets the headings and any card
+                without a partner stretch across both columns. At 950px, I
+                switched the whole Our Services section to a four-column grid,
+                with one column per category and the cards stacking inside it.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/path-to-success/services-xl.webp"
+                  alt="Our Services section in four columns: One-on-One Coaching with three cards, Group Coaching with two, and Workshops and Seminars and Online Courses with one each"
+                  loading="lazy"
+                  width="1600"
+                  height="1465"
+                />
+                <figcaption>One column per category at 950px and up</figcaption>
+              </figure>
+              <p>
+                The pricing tables follow the same idea, going from one column
+                to two at 620px and four at 950px, with the Pricing heading
+                spanning the full row.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/path-to-success/pricing-xl.webp"
+                  alt="Pricing section with four tables side by side for One-on-One Coaching, Group Coaching, Workshops and Seminars, and Online Courses"
+                  loading="lazy"
+                  width="1600"
+                  height="343"
+                />
+                <figcaption>Pricing tables in four columns</figcaption>
+              </figure>
+            </div>
 
-        <script src="js/index.js"></script>
-    </body>
+            <div class="case-block reveal">
+              <h3>Placing the Schedule Now Button</h3>
+              <p>
+                In the "Take the First Step" section at the bottom of the page,
+                the mockup puts the Schedule Now button beside the paragraph
+                instead of under it. I turned the section into a two-column grid
+                at 620px, had the heading span both columns, and let the button
+                fill the right column. At 950px, I narrowed the button to half
+                the column so it sits like the mockup, with a drop shadow to
+                make it stand out.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/path-to-success/first-step-xl.webp"
+                  alt="Take the First Step Today section with the paragraph on the left and a white Schedule Now button on the right"
+                  loading="lazy"
+                  width="1600"
+                  height="206"
+                />
+                <figcaption>Schedule Now beside the paragraph</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06. Results -->
+        <section
+          class="section section-alt case-section"
+          id="results"
+          aria-labelledby="resultsHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="resultsHeading">
+              <span class="section-index">06.</span>Results &amp; Looking Back
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The finished page follows the mockups at all four breakpoints
+                and is live on GitHub Pages. Most of the responsive behavior
+                comes from CSS Grid, with a few <code>grid-column</code> rules
+                doing much of the work.
+              </p>
+            </div>
+
+            <ul class="case-cards reveal">
+              <li>
+                <h3>A Working Mobile Menu</h3>
+                <p>
+                  Below 950px, "Menu" is a label rather than a button. Today I'd
+                  make it a real toggle so phone visitors can use the navigation
+                  too.
+                </p>
+              </li>
+              <li>
+                <h3>Accessible Tables</h3>
+                <p>
+                  I'd add <code>&lt;thead&gt;</code>, <code>scope</code>
+                  attributes, and captions so screen readers announce each price
+                  with its service.
+                </p>
+              </li>
+              <li>
+                <h3>Fewer Fixed Values</h3>
+                <p>
+                  I'd lean on <code>gap</code> instead of per-item margins, so
+                  spacing stays even without adjusting each tile.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Case Study Footer -->
+        <div class="case-footer">
+          <div class="wrap">
+            <section class="case-credits" aria-labelledby="creditsHeading">
+              <h2 class="subsection-heading" id="creditsHeading">Credits</h2>
+              <ul>
+                <li>
+                  Content, design mockups, style guide, and service icons were
+                  provided. I wrote all of the HTML and CSS.
+                </li>
+              </ul>
+            </section>
+
+            <nav class="case-pager" aria-label="Case study">
+              <a class="project-link" href="index.html#work"
+                ><span aria-hidden="true">&larr; </span>Back to All Work</a
+              >
+              <a class="project-link" href="good-eats-case-study.html"
+                >Next: Good Eats<span aria-hidden="true"> &rarr;</span></a
+              >
+            </nav>
+          </div>
+        </div>
+      </article>
+
+      <!-- CTA -->
+      <section
+        class="section section-alt cta-band"
+        aria-labelledby="ctaHeading"
+      >
+        <div class="wrap cta-inner reveal">
+          <h2 class="cta-heading" id="ctaHeading">
+            Got a project or a role in mind?
+          </h2>
+          <p class="cta-text">
+            I'm looking for full-time front-end opportunities and always up for
+            a good project conversation.
+          </p>
+          <div class="hero-actions cta-actions">
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+            <a class="btn btn-ghost" href="Sebastian_Torres_Resume.pdf"
+              >Download Resume</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>&copy; <span id="year"></span> Sebastian Meza-Torres</p>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Back to Top"
+    ></button>
+
+    <script src="js/index.js"></script>
+  </body>
 </html>
