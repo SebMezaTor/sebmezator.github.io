@@ -179,7 +179,317 @@
           </div>
         </div>
 
-        
+         <!-- Table of Contents -->
+        <nav class="case-toc" aria-label="Case study sections">
+          <div class="wrap">
+            <ol>
+              <li>
+                <a href="#overview"
+                  ><span class="nav-index">01</span>Overview</a
+                >
+              </li>
+              <li>
+                <a href="#design"
+                  ><span class="nav-index">02</span>Design System</a
+                >
+              </li>
+              <li>
+                <a href="#structure"
+                  ><span class="nav-index">03</span>Structure</a
+                >
+              </li>
+              <li>
+                <a href="#breakpoints"
+                  ><span class="nav-index">04</span>Breakpoints</a
+                >
+              </li>
+              <li>
+                <a href="#challenges"
+                  ><span class="nav-index">05</span>Challenges</a
+                >
+              </li>
+              <li>
+                <a href="#results"
+                  ><span class="nav-index">06</span>Results</a
+                >
+              </li>
+            </ol>
+          </div>
+        </nav>
+
+         <!-- 01. Overview -->
+        <section
+          class="section case-section"
+          id="overview"
+          aria-labelledby="overviewHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="overviewHeading">
+              <span class="section-index">01.</span>Overview
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                Path to Success is a life-coaching business that offers four
+                kinds of support: one-on-one coaching, group coaching,
+                workshops and seminars, and online courses. The site needed to
+                present all of them on one page, so visitors could compare
+                services and prices at a glance and then book a free
+                consultation.
+              </p>
+              <p>
+                I was given the content, a set of design mockups, a style guide
+                with fonts and colors, and the service icons. My job was to
+                build the page from scratch in HTML and CSS, match the mockups
+                at four breakpoints, and publish it with GitHub Pages.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Project Goals</h3>
+              <ul class="case-list">
+                <li>
+                  <strong>Match the mockups.</strong> Follow the provided
+                  layouts, fonts, and colors at every screen size.
+                </li>
+                <li>
+                  <strong>Easy to compare.</strong> Organize seven services
+                  into four clear categories, with pricing laid out the same
+                  way.
+                </li>
+                <li>
+                  <strong>Logical structure.</strong> Semantic, validated HTML
+                  with a clean heading outline.
+                </li>
+                <li>
+                  <strong>Organized CSS.</strong> A clearly labeled stylesheet:
+                  imported fonts, reset, root variables, mobile-first base
+                  styles, then one media query per breakpoint.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02. Design System -->
+        <section
+          class="section section-alt case-section"
+          id="design"
+          aria-labelledby="designHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="designHeading">
+              <span class="section-index">02.</span>Design System
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The style guide paired Kavoon, a rounded display font, for the
+                main headings with Inter for everything else. I stored all
+                seven brand colors as CSS custom properties, so every section
+                pulls from the same palette.
+              </p>
+              <ul class="swatch-list" aria-label="Path to Success color palette">
+                <li>
+                  <span class="swatch swatch-pts-teal"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Teal</span
+                    ><code>#4CA7C0</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-pts-purple"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Purple</span
+                    ><code>#484FB7</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-pts-lavender"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Lavender</span
+                    ><code>#6B8FE7</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-pts-yellow"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Yellow</span
+                    ><code>#E9BB57</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-pts-pink"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Pink</span
+                    ><code>#D9526F</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-pts-dark-gray"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Dark Gray</span
+                    ><code>#1E1E1E</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-pts-white"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">White</span
+                    ><code>#FFFFFF</code></span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+         <!-- 03. Structure -->
+        <section
+          class="section case-section"
+          id="structure"
+          aria-labelledby="structureHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="structureHeading">
+              <span class="section-index">03.</span>Information Architecture
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                Before styling anything, I organized the content into a clear
+                hierarchy and checked the heading outline with a validator. The
+                page runs from one <code>&lt;h1&gt;</code> down to
+                <code>&lt;h4&gt;</code> service names, without skipping a
+                level.
+              </p>
+              <ul class="case-list">
+                <li>
+                  <strong>Nested sections.</strong> "Our Services" holds four
+                  category sections, and each category holds its own service
+                  cards, so the HTML mirrors how the business groups its
+                  offerings.
+                </li>
+                <li>
+                  <strong>Tables for pricing.</strong> Each category's prices
+                  sit in a table with Service and Cost headers, since the
+                  content really is tabular data.
+                </li>
+                <li>
+                  <strong>Anchor navigation.</strong> The nav links jump to
+                  Our Services, Why Choose Us, Pricing, and Take the First Step
+                  using section IDs.
+                </li>
+                <li>
+                  <strong>Clear landmarks.</strong>
+                  <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+                  <code>&lt;main&gt;</code>, and
+                  <code>&lt;footer&gt;</code> wrap the page's main regions.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+         <!-- 04. Breakpoints -->
+        <section
+          class="section section-alt case-section"
+          id="breakpoints"
+          aria-labelledby="breakpointsHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="breakpointsHeading">
+              <span class="section-index">04.</span>Four Breakpoints
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The CSS is mobile-first. Each breakpoint builds on the one
+                before it, mostly by changing grid columns and letting
+                headings span across them.
+              </p>
+            </div>
+
+            <div class="case-gallery case-gallery-quarters">
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/path-to-success/breakpoint-small.webp"
+                  alt="Small layout with a Menu tab, the Path to Success header, and service cards stacked in one column"
+                  loading="lazy"
+                  width="700"
+                  height="1400"
+                />
+                <figcaption>Small (450px): one column</figcaption>
+              </figure>
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/path-to-success/breakpoint-medium.webp"
+                  alt="Medium layout with service cards in two columns and the full tagline under the header"
+                  loading="lazy"
+                  width="900"
+                  height="1452"
+                />
+                <figcaption>Medium (620px): two-column cards</figcaption>
+              </figure>
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/path-to-success/breakpoint-large.webp"
+                  alt="Large layout with a yellow navigation bar in the top corner and the four service categories in four columns"
+                  loading="lazy"
+                  width="1400"
+                  height="1179"
+                />
+                <figcaption>Large (950px): full nav, four columns</figcaption>
+              </figure>
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/path-to-success/breakpoint-xl.webp"
+                  alt="Extra large layout with the page held to a 1280px maximum width and centered"
+                  loading="lazy"
+                  width="1600"
+                  height="950"
+                />
+                <figcaption>XL (1280px): capped width, centered</figcaption>
+              </figure>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Color-Coded Tiles</h3>
+              <p>
+                The four "Why Choose Us" reasons each get their own brand
+                color. Instead of adding a class to every item, I used
+                <code>:nth-child()</code> selectors to color them. They sit in
+                a two-by-two grid on small screens and switch to a single row
+                at 620px.
+              </p>
+              <div class="case-gallery">
+                <figure class="case-figure">
+                  <img
+                    src="Images/path-to-success/choose-us-small.webp"
+                    alt="Why Choose Us section on a small screen with four colored tiles in a two by two grid"
+                    loading="lazy"
+                    width="900"
+                    height="500"
+                  />
+                  <figcaption>Small: two-by-two grid</figcaption>
+                </figure>
+                <figure class="case-figure">
+                  <img
+                    src="Images/path-to-success/choose-us-medium.webp"
+                    alt="Why Choose Us section on a medium screen with four colored tiles in one row"
+                    loading="lazy"
+                    width="1240"
+                    height="330"
+                  />
+                  <figcaption>Medium: one row</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+
 
 
         <script src="js/index.js"></script>
