@@ -313,6 +313,398 @@
           </div>
         </section>
 
-        
+        <!-- 03. SEO -->
+        <section
+          class="section case-section"
+          id="seo"
+          aria-labelledby="seoHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="seoHeading">
+              <span class="section-index">03.</span>Stage 2: SEO &amp; Social
+              Sharing
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                Next, I took an existing version of the page and cleaned it
+                up. I corrected heading levels until the outline matched the
+                intended structure, added and edited alt text where it was
+                needed, and filled in the <code>&lt;head&gt;</code>.
+              </p>
+              <ul class="case-list">
+                <li>
+                  <strong>Standard meta tags</strong> for the description,
+                  keywords, author, viewport, and search engine indexing.
+                </li>
+                <li>
+                  <strong>Open Graph tags</strong> so links shared on
+                  Facebook, LinkedIn, and messaging apps show a title,
+                  description, and image.
+                </li>
+                <li>
+                  <strong>A Twitter large image card</strong> so shared links
+                  display a full-width photo preview.
+                </li>
+                <li>
+                  <strong>Canonical and language links</strong> that point
+                  search engines to the main version of the page.
+                </li>
+              </ul>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>A Few of the Tags</h3>
+              <pre class="case-code"><code>&lt;meta property="og:title" content="Wunderlust Travel: Majorca"&gt;
+&lt;meta property="og:type" content="website"&gt;
+&lt;meta property="og:image" content="images/majorca-cove.png"&gt;
+
+&lt;meta name="twitter:card" content="summary_large_image"&gt;
+&lt;meta name="twitter:title" content="Wunderlust Travel: Majorca"&gt;
+
+&lt;link rel="canonical" href="https://www.wunderlust.com/majorca"&gt;</code></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04. Responsive CSS -->
+        <section
+          class="section section-alt case-section"
+          id="css"
+          aria-labelledby="cssHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="cssHeading">
+              <span class="section-index">04.</span>Stage 3: Responsive CSS
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                For the final stage, I wrote the full stylesheet for a
+                provided HTML file. The rule was that the CSS had to work with
+                the HTML exactly as given, so every layout change came from
+                selectors and styles alone. I started from a CSS reset, built
+                the phone layout first, and added breakpoints at 600px and
+                950px.
+              </p>
+              <p>
+                The brand guide called for Molle, a flowing script, on the
+                headings and Montserrat for everything else, with this
+                palette:
+              </p>
+              <ul class="swatch-list" aria-label="Wunderlust color palette">
+                <li>
+                  <span class="swatch swatch-wl-yellow"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Yellow</span
+                    ><code>#F6D64A</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-wl-teal"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Teal</span
+                    ><code>#55BCD5</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-wl-purple"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Purple</span
+                    ><code>#9B26B0</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-wl-blue"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Blue</span
+                    ><code>#499BD2</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-wl-dark-gray"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Dark Gray</span
+                    ><code>#222222</code></span
+                  >
+                </li>
+                <li>
+                  <span class="swatch swatch-wl-light-gray"></span>
+                  <span class="swatch-text"
+                    ><span class="swatch-name">Light Gray</span
+                    ><code>#EAEAEA</code></span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="case-gallery case-gallery-thirds">
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/wunderlust/breakpoint-small.webp"
+                  alt="Small layout with a yellow Menu button, the Wunderlust logo and tagline, the Majorca intro, and stacked photos"
+                  loading="lazy"
+                  width="700"
+                  height="1680"
+                />
+                <figcaption>Small: Menu button, stacked photos</figcaption>
+              </figure>
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/wunderlust/breakpoint-medium.webp"
+                  alt="Medium layout with the logo beside the title, a row of navigation tabs, and photos in two columns"
+                  loading="lazy"
+                  width="1000"
+                  height="1302"
+                />
+                <figcaption>Medium (600px): tabs, two-column photos</figcaption>
+              </figure>
+              <figure class="case-figure reveal">
+                <img
+                  src="Images/wunderlust/breakpoint-large.webp"
+                  alt="Large layout with navigation tabs in the top right corner, the intro text on the left, and a photo grid on the right"
+                  loading="lazy"
+                  width="1600"
+                  height="950"
+                />
+                <figcaption>Large (950px): text beside the photo grid</figcaption>
+              </figure>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Other Details</h3>
+              <ul class="case-list">
+                <li>
+                  <strong>CSS-only menu.</strong> On phones, a hidden checkbox
+                  and its label open and close the navigation, with no
+                  JavaScript.
+                </li>
+                <li>
+                  <strong>Custom radio buttons.</strong> I removed the default
+                  styling with <code>appearance: none</code> and drew purple
+                  rings, using a radial gradient to fill the selected one.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+         <!-- 05. Challenges -->
+        <section
+          class="section case-section"
+          id="challenges"
+          aria-labelledby="challengesHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="challengesHeading">
+              <span class="section-index">05.</span>Challenges
+            </h2>
+
+            <div class="case-block reveal">
+              <h3>The Contact Form Grid</h3>
+              <p>
+                This was the hardest part. On phones, the form is one long
+                column. On large screens, the mockup splits it into three:
+                names on the left, contact method, email, and phone in the
+                middle, and the dropdowns and Submit button on the right.
+                Because I couldn't change the HTML, I had to work with the
+                three groups it already had. I turned the form into a
+                three-column grid at 950px, placed the middle group with
+                <code>grid-column: 2 / 3</code>, and adjusted spacing until
+                the fields lined up.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/wunderlust/form-large.webp"
+                  alt="Contact form in three columns: first and last name, contact method with email and phone, and destination and travel time dropdowns with a purple Submit button"
+                  loading="lazy"
+                  width="1600"
+                  height="401"
+                />
+                <figcaption>Three-column form at 950px</figcaption>
+              </figure>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Getting the Testimonial Quotes to Show</h3>
+              <p>
+                The testimonials were already in <code>&lt;q&gt;</code>
+                elements, but no quotation marks appeared. It took me a while
+                to figure out why: the CSS reset sets
+                <code>quotes: none</code>, which removes them. I added the
+                curly quotes back myself:
+              </p>
+              <pre class="case-code"><code>q {
+  font-style: italic;
+  quotes: "“" "”";
+}
+
+q::before {
+  content: open-quote;
+}
+
+q::after {
+  content: close-quote;
+}</code></pre>
+              <figure class="case-figure">
+                <img
+                  src="Images/wunderlust/testimonials-large.webp"
+                  alt="Testimonials section with four round traveler portraits, names, hometowns, and italic quotes in curly quotation marks"
+                  loading="lazy"
+                  width="1600"
+                  height="650"
+                />
+                <figcaption>Curly quotes restored on every testimonial</figcaption>
+              </figure>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>The Header Grid</h3>
+              <p>
+                The header changes the most between screen sizes. On phones,
+                it's a two-column grid with the logo beside the Menu button.
+                At 600px, I switched to a four-column grid and used
+                <code>grid-column</code> and <code>grid-row</code> to place
+                the title and tagline beside the logo, with the navigation
+                spanning the full width below. At 950px, the navigation moves
+                up into the top right corner as a row of tabs.
+              </p>
+              <figure class="case-figure">
+                <img
+                  src="Images/wunderlust/header-medium.webp"
+                  alt="Medium screen header with the logo on the left, the Wunderlust title and tagline beside it, and four navigation tabs below"
+                  loading="lazy"
+                  width="1000"
+                  height="332"
+                />
+                <figcaption>Four-column header at 600px</figcaption>
+              </figure>
+              <figure class="case-figure">
+                <img
+                  src="Images/wunderlust/header-large.webp"
+                  alt="Large screen header with the logo and title on the left and navigation tabs in the top right corner"
+                  loading="lazy"
+                  width="1600"
+                  height="188"
+                />
+                <figcaption>Navigation tabs in the corner at 950px</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06. Results -->
+        <section
+          class="section section-alt case-section"
+          id="results"
+          aria-labelledby="resultsHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="resultsHeading">
+              <span class="section-index">06.</span>Results &amp; Looking Back
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The finished page works from 320px up and is live on GitHub
+                Pages. Splitting the work into stages meant I practiced
+                accessibility, SEO, and layout one at a time, and styling HTML
+                I couldn't change taught me to get the most out of selectors.
+              </p>
+            </div>
+
+            <ul class="case-cards reveal">
+              <li>
+                <h3>Grid Over Offsets</h3>
+                <p>
+                  At 950px, the header title and tagline are placed with
+                  absolute positioning and pixel offsets. I'd keep them in the
+                  grid instead, so they adapt to the screen on their own.
+                </p>
+              </li>
+              <li>
+                <h3>Source Order</h3>
+                <p>
+                  The browser uses the first <code>&lt;source&gt;</code> that
+                  matches, so the 780px rule catches small screens before the
+                  320px one. I'd order the sources so phones get the smallest
+                  image.
+                </p>
+              </li>
+              <li>
+                <h3>Lighter Font Loading</h3>
+                <p>
+                  The stylesheet imports a few fonts the page doesn't use.
+                  Loading only Molle and Montserrat would make the page faster.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Case Study Footer -->
+        <div class="case-footer">
+          <div class="wrap">
+            <section class="case-credits" aria-labelledby="creditsHeading">
+              <h2 class="subsection-heading" id="creditsHeading">Credits</h2>
+              <ul>
+                <li>
+                  Content, photos, the brand guide, and mockups were provided,
+                  along with the HTML file for the styled page. I wrote the
+                  HTML for the first stage, the head and heading fixes for the
+                  second, and all of the CSS.
+                </li>
+              </ul>
+            </section>
+
+            <nav class="case-pager" aria-label="Case study">
+              <a class="project-link" href="index.html#work"
+                ><span aria-hidden="true">&larr; </span>Back to All Work</a
+              >
+              <a class="project-link" href="fionas-farm-case-study.html"
+                >Next: Fiona's Farm<span aria-hidden="true"> &rarr;</span></a
+              >
+            </nav>
+          </div>
+        </div>
+      </article>
+
+      <!-- CTA -->
+      <section
+        class="section section-alt cta-band"
+        aria-labelledby="ctaHeading"
+      >
+        <div class="wrap cta-inner reveal">
+          <h2 class="cta-heading" id="ctaHeading">
+            Got a project or a role in mind?
+          </h2>
+          <p class="cta-text">
+            I'm looking for full-time front-end opportunities and always up for
+            a good project conversation.
+          </p>
+          <div class="hero-actions cta-actions">
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+            <a class="btn btn-ghost" href="Sebastian_Torres_Resume.pdf"
+              >Download Resume</a
+            >
+          </div>
+        </div>
+      </section>
+
   </main>
+
+   <!-- Footer -->
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>&copy; <span id="year"></span> Sebastian Meza-Torres</p>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Back to Top"
+    ></button>
+<script src="js/index.js"></script>
 </body>
+</html>
