@@ -258,6 +258,369 @@
           </div>
         </div>
       </section>
+
+      <!-- 02. Design -->
+      <section
+        class="section section-alt case-section"
+        id="design"
+        aria-labelledby="designHeading"
+      >
+        <div class="wrap case-body">
+          <h2 class="section-heading reveal" id="designHeading">
+            <span class="section-index">02.</span>The Design
+          </h2>
+
+          <div class="case-block reveal">
+            <p>
+              The style guide paired Irish Grover, a playful hand-drawn font,
+              for the headings with Habibi for the body text. A bright green
+              frames the header and footer, and orange highlights the navigation
+              buttons. I stored the colors as CSS custom properties.
+            </p>
+            <ul class="swatch-list" aria-label="Fiona's Farm color palette">
+              <li>
+                <span class="swatch swatch-farm-green"></span>
+                <span class="swatch-text"
+                  ><span class="swatch-name">Green</span
+                  ><code>#06A816</code></span
+                >
+              </li>
+              <li>
+                <span class="swatch swatch-farm-orange"></span>
+                <span class="swatch-text"
+                  ><span class="swatch-name">Orange</span
+                  ><code>#E75D02</code></span
+                >
+              </li>
+              <li>
+                <span class="swatch swatch-farm-black"></span>
+                <span class="swatch-text"
+                  ><span class="swatch-name">Black</span
+                  ><code>#000000</code></span
+                >
+              </li>
+              <li>
+                <span class="swatch swatch-farm-white"></span>
+                <span class="swatch-text"
+                  ><span class="swatch-name">White</span
+                  ><code>#FFFFFF</code></span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. Structure -->
+      <section
+        class="section case-section"
+        id="structure"
+        aria-labelledby="structureHeading"
+      >
+        <div class="wrap case-body">
+          <h2 class="section-heading reveal" id="structureHeading">
+            <span class="section-index">03.</span>Semantic Structure
+          </h2>
+
+          <div class="case-block reveal">
+            <p>
+              I wrapped each piece of content in the tag that describes it,
+              grouped related content into sections, and ran the page through a
+              validator to check the heading outline.
+            </p>
+            <ul class="case-list">
+              <li>
+                <strong>Nested sections.</strong> Fruits and Vegetables are each
+                a section with an intro paragraph and a nested "for Sale"
+                section holding the products.
+              </li>
+              <li>
+                <strong
+                  ><code>&lt;figure&gt;</code> and
+                  <code>&lt;figcaption&gt;</code></strong
+                >
+                pair each product photo with its name.
+              </li>
+              <li>
+                <strong><code>&lt;address&gt;</code></strong> holds the street
+                address and phone number.
+              </li>
+              <li>
+                <strong><code>&lt;dl&gt;</code></strong> pairs each day of the
+                week with its opening hours.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. Breakpoints -->
+      <section
+        class="section section-alt case-section"
+        id="breakpoints"
+        aria-labelledby="breakpointsHeading"
+      >
+        <div class="wrap case-body">
+          <h2 class="section-heading reveal" id="breakpointsHeading">
+            <span class="section-index">04.</span>Four Breakpoints
+          </h2>
+
+          <div class="case-block reveal">
+            <p>
+              The gallery grows from one photo per row on a phone to four per
+              row on a wide desktop screen, and the header and footer adjust
+              along with it.
+            </p>
+          </div>
+
+          <div class="case-gallery case-gallery-quarters">
+            <figure class="case-figure reveal">
+              <img
+                src="Images/fionas-farm/breakpoint-small.webp"
+                alt="Small layout with the green header, stacked Fruits and Vegetables buttons, the Fruits intro, and one product photo per row"
+                loading="lazy"
+                width="700"
+                height="1472"
+              />
+              <figcaption>Small (428px): one per row</figcaption>
+            </figure>
+            <figure class="case-figure reveal">
+              <img
+                src="Images/fionas-farm/breakpoint-medium.webp"
+                alt="Medium layout with the tagline on the right of the header and two product photos per row"
+                loading="lazy"
+                width="900"
+                height="1079"
+              />
+              <figcaption>Medium (834px): two per row</figcaption>
+            </figure>
+            <figure class="case-figure reveal">
+              <img
+                src="Images/fionas-farm/breakpoint-large.webp"
+                alt="Large layout with three product photos per row"
+                loading="lazy"
+                width="1400"
+                height="897"
+              />
+              <figcaption>Large (1280px): three per row</figcaption>
+            </figure>
+            <figure class="case-figure reveal">
+              <img
+                src="Images/fionas-farm/breakpoint-xl.webp"
+                alt="Extra large layout with four product photos per row"
+                loading="lazy"
+                width="1600"
+                height="911"
+              />
+              <figcaption>XL (1440px): four per row</figcaption>
+            </figure>
+          </div>
+
+          <div class="case-block reveal">
+            <h3>Captions Over the Photos</h3>
+            <p>
+              In the mockups, each product name sits on a dark strip across the
+              bottom of its photo. I set each figure to
+              <code>position: relative</code> and its caption to
+              <code>position: absolute</code> at the bottom, with a
+              semi-transparent black background so the white text stays readable
+              on any photo. A fixed "Top" button in the corner lets visitors
+              jump back up from anywhere on the page.
+            </p>
+            <figure class="case-figure case-figure-narrow">
+              <img
+                src="Images/fionas-farm/caption-closeup.webp"
+                alt="Photo of an apple with the word Apples on a semi-transparent dark strip across the bottom"
+                loading="lazy"
+                width="600"
+                height="600"
+              />
+              <figcaption>Caption layered over the photo</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. Challenges -->
+      <section
+        class="section case-section"
+        id="challenges"
+        aria-labelledby="challengesHeading"
+      >
+        <div class="wrap case-body">
+          <h2 class="section-heading reveal" id="challengesHeading">
+            <span class="section-index">05.</span>Challenges
+          </h2>
+
+          <div class="case-block reveal">
+            <h3>Relearning Media Queries</h3>
+            <p>
+              This was the hardest part. I had to relearn how media queries
+              work, including which way breakpoints build on each other. I wrote
+              my queries with <code>max-width</code>, which styles the large
+              screen first and then overrides it for smaller ones. It works, but
+              <code>max-width</code> queries overlap: at 428px, the small,
+              medium, large, and XL rules all apply at once, which made it hard
+              to predict which rule would win at each size.
+            </p>
+          </div>
+
+          <div class="case-block reveal">
+            <h3>Growing the Produce Gallery</h3>
+            <p>
+              I wanted the 24 photos to go from one column to four as the screen
+              got bigger. I wrote a four-column CSS Grid for the fruits and
+              vegetables, but its class names never made it onto the HTML
+              sections, so the grid never took effect. The gallery works because
+              each figure is <code>inline-block</code>, so the photos wrap like
+              words in a sentence and fit one, two, three, or four to a row
+              depending on the screen width.
+            </p>
+            <figure class="case-figure">
+              <img
+                src="Images/fionas-farm/fruits-xl.webp"
+                alt="Fruits for Sale gallery with twelve fruit photos in three rows of four"
+                loading="lazy"
+                width="1600"
+                height="1205"
+              />
+              <figcaption>Twelve fruits, four per row at 1440px</figcaption>
+            </figure>
+          </div>
+
+          <div class="case-block reveal">
+            <h3>The Footer</h3>
+            <p>
+              The mockups put Contact on the left and Hours on the right on
+              larger screens, then center everything in one column on a phone. I
+              used a two-column grid for the footer and right-aligned the hours
+              list. On small screens, I switched the footer to a centered
+              flexbox column so the address and hours stack on top of each
+              other.
+            </p>
+            <figure class="case-figure case-figure-narrow">
+              <img
+                src="Images/fionas-farm/footer-small.webp"
+                alt="Small screen footer with Contact, the address, Hours, and the weekly schedule centered in one column"
+                loading="lazy"
+                width="700"
+                height="898"
+              />
+              <figcaption>Small: one centered column</figcaption>
+            </figure>
+            <figure class="case-figure">
+              <img
+                src="Images/fionas-farm/footer-xl.webp"
+                alt="Large screen footer with Contact and the address on the left and the weekly hours right-aligned on the right"
+                loading="lazy"
+                width="1600"
+                height="400"
+              />
+              <figcaption>Large: two columns</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Results -->
+      <section
+        class="section section-alt case-section"
+        id="results"
+        aria-labelledby="resultsHeading"
+      >
+        <div class="wrap case-body">
+          <h2 class="section-heading reveal" id="resultsHeading">
+            <span class="section-index">06.</span>Results &amp; Looking Back
+          </h2>
+
+          <div class="case-block reveal">
+            <p>
+              The finished site shows all 24 products across four breakpoints
+              and is live on GitHub Pages. As one of my first projects, it's a
+              good marker of where I started. Most of what I'd change now comes
+              straight from the struggles above.
+            </p>
+          </div>
+
+          <ul class="case-cards reveal">
+            <li>
+              <h3>Mobile-First Queries</h3>
+              <p>
+                I now write media queries with <code>min-width</code> only,
+                starting from the phone layout and adding to it, so rules build
+                on each other instead of undoing each other.
+              </p>
+            </li>
+            <li>
+              <h3>A Real Grid</h3>
+              <p>
+                I'd apply the grid to the gallery and change the column count at
+                each breakpoint, with <code>gap</code> handling the spacing.
+              </p>
+            </li>
+            <li>
+              <h3>Working Navigation</h3>
+              <p>
+                I'd link the Fruits and Vegetables buttons to their sections
+                with IDs, and give the photos shorter alt text like "Apples."
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Case Study Footer -->
+      <div class="case-footer">
+        <div class="wrap">
+          <section class="case-credits" aria-labelledby="creditsHeading">
+            <h2 class="subsection-heading" id="creditsHeading">Credits</h2>
+            <ul>
+              <li>
+                Content, product photos, design mockups, and the style guide
+                were provided. I wrote all of the HTML and CSS.
+              </li>
+            </ul>
+          </section>
+
+          <nav class="case-pager" aria-label="Case study">
+            <a class="project-link" href="index.html#work"
+              ><span aria-hidden="true">&larr; </span>Back to All Work</a
+            >
+            <a class="project-link" href="path-to-success-case-study.html"
+              >Next: Path to Success<span aria-hidden="true"> &rarr;</span></a
+            >
+          </nav>
+        </div>
+      </div>
     </article>
+
+    <!-- CTA -->
+    <section class="section section-alt cta-band" aria-labelledby="ctaHeading">
+      <div class="wrap cta-inner reveal">
+        <h2 class="cta-heading" id="ctaHeading">
+          Got a project or a role in mind?
+        </h2>
+        <p class="cta-text">
+          I'm looking for full-time front-end opportunities and always up for a
+          good project conversation.
+        </p>
+        <div class="hero-actions cta-actions">
+          <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+          <a class="btn btn-ghost" href="Sebastian_Torres_Resume.pdf"
+            >Download Resume</a
+          >
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> Sebastian Meza-Torres</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to Top"></button>
+  <script src="js/index.js"></script>
 </body>

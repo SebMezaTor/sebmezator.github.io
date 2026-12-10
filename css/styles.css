@@ -1735,3 +1735,19 @@ body.is-loaded {
 .case-gallery {
   align-items: start;
 }
+
+.swatch-farm-green {
+  background: #06a816;
+}
+
+.swatch-farm-orange {
+  background: #e75d02;
+}
+
+.swatch-farm-black {
+  background: #000000;
+}
+
+.swatch-farm-white {
+  background: #ffffff;
+}
