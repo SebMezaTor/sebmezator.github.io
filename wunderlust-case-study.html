@@ -146,26 +146,173 @@
             </div>
           </div>
 
-          <dl class="facts-list reveal">
-            <div>
-              <dt>Role</dt>
-              <dd>Front-End Developer</dd>
-            </div>
-            <div>
-              <dt>Tools</dt>
-              <dd>HTML, CSS, VS Code, GitHub Pages</dd>
-            </div>
-            <div>
-              <dt>Focus</dt>
-              <dd>Accessibility, SEO, Responsive CSS</dd>
-            </div>
-            <div>
-              <dt>Screens</dt>
-              <dd>320px and up</dd>
-            </div>
-          </dl>
+           <dl class="facts-list reveal">
+              <div>
+                <dt>Role</dt>
+                <dd>Front-End Developer</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>HTML, CSS, VS Code, GitHub Pages</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Accessibility, SEO, Responsive CSS</dd>
+              </div>
+              <div>
+                <dt>Screens</dt>
+                <dd>320px and up</dd>
+              </div>
+            </dl>
+
+            <figure class="case-cover reveal">
+              <img
+                src="Images/wunderlust-majorca.webp"
+                alt="Wunderlust travel site showing coastal photography of Majorca"
+                width="800"
+                height="500"
+              />
+            </figure>
+          </div>
         </div>
-      </div>
-    </article>
+
+         <!-- Table of Contents -->
+        <nav class="case-toc" aria-label="Case study sections">
+          <div class="wrap">
+            <ol>
+              <li>
+                <a href="#overview"
+                  ><span class="nav-index">01</span>Overview</a
+                >
+              </li>
+              <li>
+                <a href="#html"
+                  ><span class="nav-index">02</span>Accessible HTML</a
+                >
+              </li>
+              <li>
+                <a href="#seo"><span class="nav-index">03</span>SEO</a>
+              </li>
+              <li>
+                <a href="#css"
+                  ><span class="nav-index">04</span>Responsive CSS</a
+                >
+              </li>
+              <li>
+                <a href="#challenges"
+                  ><span class="nav-index">05</span>Challenges</a
+                >
+              </li>
+              <li>
+                <a href="#results"
+                  ><span class="nav-index">06</span>Results</a
+                >
+              </li>
+            </ol>
+          </div>
+        </nav>
+
+        <!-- 01. Overview -->
+        <section
+          class="section case-section"
+          id="overview"
+          aria-labelledby="overviewHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="overviewHeading">
+              <span class="section-index">01.</span>Overview
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                Wunderlust Travel helps people plan trips to destinations
+                across Spain. This page introduces Majorca, an island known
+                for turquoise water and hidden coves. It helps visitors plan
+                their trip, read traveler testimonials, learn quick facts
+                about the island, and get in touch through a contact form.
+              </p>
+              <p>
+                I built the page in three stages, each focused on a different
+                skill. The content, photos, brand guide, and mockups were
+                provided.
+              </p>
+            </div>
+
+            <ol class="case-cards case-steps reveal">
+              <li>
+                <h3>Accessible HTML</h3>
+                <p>
+                  Code the content as semantic, validated HTML with a skip
+                  link, an accessible form, and art-directed responsive
+                  images. No CSS at all.
+                </p>
+              </li>
+              <li>
+                <h3>SEO &amp; Sharing</h3>
+                <p>
+                  Fix an existing page's headings and alt text, then add the
+                  meta tags that control search results and social media
+                  previews.
+                </p>
+              </li>
+              <li>
+                <h3>Responsive CSS</h3>
+                <p>
+                  Style a provided HTML file to match the mockups, mobile-first
+                  from 320px up, without changing a single line of the HTML.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+         <!-- 02. Accessible HTML -->
+        <section
+          class="section section-alt case-section"
+          id="html"
+          aria-labelledby="htmlHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="htmlHeading">
+              <span class="section-index">02.</span>Stage 1: Accessible HTML
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The first version had no styles at all, so every decision was
+                about structure and meaning. I validated the page and its
+                heading outline until both came back clean.
+              </p>
+              <ul class="case-list">
+                <li>
+                  <strong>Skip link.</strong> The first link on the page jumps
+                  straight to the main content, so keyboard and screen reader
+                  users don't have to tab through the navigation every time.
+                </li>
+                <li>
+                  <strong>Accessible form.</strong> Every input has a matching
+                  <code>&lt;label&gt;</code>, the contact method radio buttons
+                  are grouped in a <code>&lt;fieldset&gt;</code> with a
+                  <code>&lt;legend&gt;</code>, and <code>autocomplete</code>
+                  and <code>required</code> help people fill it out faster.
+                </li>
+                <li>
+                  <strong>Art-directed images.</strong> The logo, Majorca
+                  photos, and traveler portraits use
+                  <code>&lt;picture&gt;</code> with separate files for 320px,
+                  780px, and 1024px screens, so phones load smaller crops.
+                </li>
+                <li>
+                  <strong>Quotes for testimonials.</strong> Each traveler's
+                  words are wrapped in a <code>&lt;q&gt;</code> element, so
+                  they're marked up as actual quotations instead of plain
+                  paragraphs.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        
   </main>
 </body>
