@@ -5,11 +5,11 @@
     <meta name="author" content="Sebastian Meza-Torres" />
     <meta
       name="keywords"
-      content="about, Sebastian, tech stack, experience, web development."
+      content="About, Sebastian Meza-Torres, front-end developer, tech stack, Phoenix, Arizona."
     />
     <meta
       name="description"
-      content="This page serves as the about me page for my portfolio website."
+      content="About Sebastian Meza-Torres, a front-end developer in Phoenix, Arizona: his background, tech stack, the projects behind each skill, and what he's learning next."
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About - Sebastian Meza-Torres</title>
@@ -112,6 +112,7 @@
     </header>
 
     <main id="main">
+      <!-- Hero -->
       <section class="about-hero">
         <div class="wrap about-hero-inner">
           <div class="about-photo reveal">
@@ -128,15 +129,450 @@
             <p class="about-role">
               Front-End Developer, based in Phoenix, Arizona
             </p>
+            <p class="about-lede">
+              I design and build accessible, responsive websites with semantic
+              HTML, modern CSS, and vanilla JavaScript, from the first Figma
+              frame to the last breakpoint.
+            </p>
+
+            <p class="availability">
+              <span class="availability-dot" aria-hidden="true"></span>
+              Open to work
+            </p>
+
+            <dl class="quick-facts">
+              <div>
+                <dt>Looking for</dt>
+                <dd>Junior front-end roles</dd>
+              </div>
+              <div>
+                <dt>Work style</dt>
+                <dd>On-site, hybrid, or remote</dd>
+              </div>
+              <div>
+                <dt>Education</dt>
+                <dd>B.A.S., Arizona State University</dd>
+              </div>
+              <div>
+                <dt>Languages</dt>
+                <dd>English and Spanish</dd>
+              </div>
+              <div>
+                <dt>Learning</dt>
+                <dd>React</dd>
+              </div>
+            </dl>
+
+            <div class="hero-actions about-actions">
+              <a class="btn btn-primary" href="Sebastian_Torres_Resume.pdf"
+                >Download Resume</a
+              >
+              <a class="btn btn-ghost" href="index.html#work">See My Work</a>
+            </div>
+
+            <ul class="about-social">
+              <li><a href="https://github.com/SebMezaTor">GitHub</a></li>
+              <li>
+                <a href="https://www.linkedin.com/in/sebastian-meza-torres"
+                  >LinkedIn</a
+                >
+              </li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="wrap about-body-grid">
-          <div class="about-skills reveal">
-            <h2 class="subsection-heading">Tech Stack</h2>
-            <ul class="skills-list reveal-group" aria-label="Core Skills">
+      <!-- Bio -->
+      <section class="section" aria-labelledby="bio-heading">
+        <div class="wrap bio-grid">
+          <div class="about-body reveal">
+            <h2 class="subsection-heading" id="bio-heading">
+              The Short Version
+            </h2>
+            <p>
+              I'm a front-end developer with a B.A.S. in Internet &amp; Web
+              Development from Arizona State University (4.0 GPA, Summa Cum
+              Laude, Dean's List x3), building on an A.A.S. in Web Design &amp;
+              Development from Rio Salado College. My favorite part of the job
+              is turning a design comp into a working interface&nbsp;- getting
+              the spacing, the states, and the breakpoints to actually hold up
+              on a real phone.
+            </p>
+            <p>
+              I've also spent two years tutoring high schoolers through
+              JavaScript and pre-calculus, which turned out to be its own kind
+              of front-end practice: taking something dense and making it click
+              for whoever's on the other side of it.
+            </p>
+          </div>
+
+          <aside class="stats reveal" aria-label="By the numbers">
+            <h3 class="subsection-heading">By the Numbers</h3>
+            <dl class="stats-list">
+              <div>
+                <dt>Projects shipped</dt>
+                <dd>6</dd>
+              </div>
+              <div>
+                <dt>With JavaScript</dt>
+                <dd>5</dd>
+              </div>
+              <div>
+                <dt>Years tutoring</dt>
+                <dd>2</dd>
+              </div>
+              <div>
+                <dt>Degrees in web</dt>
+                <dd>2</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- How I Build -->
+      <section class="section section-alt" aria-labelledby="build-heading">
+        <div class="wrap">
+          <h2 class="subsection-heading reveal" id="build-heading">
+            How I Build
+          </h2>
+          <ul class="principles">
+            <li class="principle reveal">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="7" y="2" width="10" height="20" rx="2"></rect>
+                <path d="M11 18h2"></path>
+              </svg>
+              <h3>Mobile first</h3>
+              <p>
+                I style for the smallest screen first and add layout as space
+                opens up, using only min-width media queries.
+              </p>
+              <a href="little-embers-case-study.html"
+                >See it in Little Embers</a
+              >
+            </li>
+            <li class="principle reveal">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="7" r="1"></circle>
+                <path d="M8 10l4 1 4-1M12 11v4l-2 4M12 15l2 4"></path>
+              </svg>
+              <h3>Accessible by default</h3>
+              <p>
+                Semantic HTML, real buttons, keyboard support, visible focus,
+                and animations that respect reduced-motion settings.
+              </p>
+              <a href="path-to-success-case-study.html"
+                >See it in Path to Success</a
+              >
+            </li>
+            <li class="principle reveal">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                ></polygon>
+              </svg>
+              <h3>Vanilla JavaScript</h3>
+              <p>
+                Booking flows, a pickup basket, form validation, and live
+                weather from a public API, all without a framework.
+              </p>
+              <a href="fionas-farm-case-study.html">See it in Fiona's Farm</a>
+            </li>
+            <li class="principle reveal">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                <path d="M2 2l7.586 7.586"></path>
+                <circle cx="11" cy="11" r="2"></circle>
+              </svg>
+              <h3>Design to code</h3>
+              <p>
+                I work from moodboards, wireframes, and Figma comps, and I can
+                design them myself when there isn't one.
+              </p>
+              <a href="saga-v-case-study.html">See it in Saga V</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Tech Stack -->
+      <section class="section" aria-labelledby="stack-heading">
+        <div class="wrap about-skills reveal">
+          <h2 class="subsection-heading" id="stack-heading">Tech Stack</h2>
+          <p class="stack-hint">Pick a skill to see where I've used it.</p>
+          <ul
+            class="skills-list reveal-group"
+            id="skillsList"
+            aria-label="Core Skills"
+          >
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="8 4 3 12 8 20"></polyline>
+                <polyline points="16 4 21 12 16 20"></polyline>
+              </svg>
+              <span>HTML</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M8 3H4v4"></path>
+                <path d="M20 3h-4v4"></path>
+                <path d="M4 3l7 7"></path>
+                <path d="M20 3l-7 7"></path>
+                <circle cx="12" cy="16" r="4"></circle>
+              </svg>
+              <span>CSS</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                ></polygon>
+              </svg>
+              <span>JavaScript</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="4" width="18" height="14" rx="1"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="7" y1="13" x2="14" y2="13"></line>
+                <line x1="7" y1="16" x2="11" y2="16"></line>
+              </svg>
+              <span>WordPress</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="7" width="12" height="8" rx="1"></rect>
+                <rect x="16" y="4" width="6" height="12" rx="1"></rect>
+                <line x1="18" y1="18" x2="18" y2="20"></line>
+              </svg>
+              <span>Responsive Design</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle
+                  cx="12"
+                  cy="7"
+                  r="1.5"
+                  fill="currentColor"
+                  stroke="none"
+                ></circle>
+                <path d="M6 11l6 1.5 6-1.5"></path>
+                <path d="M12 12.5v4"></path>
+                <path d="M9 20l3-3.5 3 3.5"></path>
+              </svg>
+              <span>WCAG Accessibility</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="6" r="3"></circle>
+                <rect x="6" y="12" width="6" height="6" rx="1"></rect>
+                <polygon points="16 12 21 18 16 18"></polygon>
+              </svg>
+              <span>Figma</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="6" cy="6" r="2.5"></circle>
+                <circle cx="6" cy="18" r="2.5"></circle>
+                <circle cx="18" cy="12" r="2.5"></circle>
+                <path d="M6 8.5v7"></path>
+                <path d="M8.2 6.9l7.6 3.6"></path>
+              </svg>
+              <span>Git &amp; GitHub</span>
+            </li>
+          </ul>
+          <div
+            class="skill-panel"
+            id="skillPanel"
+            aria-live="polite"
+            hidden
+          ></div>
+        </div>
+      </section>
+
+      <!-- My Path -->
+      <section class="section section-alt" aria-labelledby="path-heading">
+        <div class="wrap">
+          <h2 class="subsection-heading reveal" id="path-heading">My Path</h2>
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <p class="timeline-when">2024</p>
+              <h3>A.A.S. in Web Design &amp; Development</h3>
+              <p class="timeline-where">Rio Salado College</p>
+              <p>
+                Built my foundation in HTML, CSS, and design with Adobe
+                Photoshop, Illustrator, and InDesign.
+              </p>
+            </li>
+            <li class="timeline-item reveal">
+              <p class="timeline-when">2024 - 2026</p>
+              <h3>B.A.S. in Internet &amp; Web Development</h3>
+              <p class="timeline-where">Arizona State University</p>
+              <p>4.0 GPA, Summa Cum Laude, and Dean's List three times.</p>
+            </li>
+            <li class="timeline-item reveal">
+              <p class="timeline-when">Team project</p>
+              <h3>Saga V web team</h3>
+              <p class="timeline-where">Mocktail brand website</p>
+              <p>
+                Built the About Us page as part of a team, working from a shared
+                design and a shared codebase.
+              </p>
+              <a href="saga-v-case-study.html">Read the case study</a>
+            </li>
+            <li class="timeline-item reveal">
+              <p class="timeline-when">2026</p>
+              <h3>Little Embers Café</h3>
+              <p class="timeline-where">Senior capstone</p>
+              <p>
+                Took a multi-page café website from moodboard and wireframes to
+                a live, responsive site.
+              </p>
+              <a href="little-embers-case-study.html">Read the case study</a>
+            </li>
+            <li class="timeline-item timeline-now reveal">
+              <p class="timeline-when">Now</p>
+              <h3>Leveling up</h3>
+              <p class="timeline-where">Open to work</p>
+              <p>
+                Adding real JavaScript features to my projects, learning React,
+                and looking for my first full-time front-end role.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Design + Off the Clock -->
+      <section class="section" aria-label="More about me">
+        <div class="wrap extras-grid">
+          <div class="extra-card reveal">
+            <h2 class="subsection-heading">I Also Design</h2>
+            <p>
+              Alongside code, I design graphics. My design work includes a movie
+              poster, a youth soccer logo and flyer, a medical brochure, and
+              photo restoration.
+            </p>
+            <ul class="tool-chips" aria-label="Design tools">
+              <li>Photoshop</li>
+              <li>Illustrator</li>
+              <li>InDesign</li>
+              <li>Figma</li>
+            </ul>
+            <a
+              class="btn btn-ghost"
+              href="https://www.behance.net/sebmezator"
+              target="_blank"
+              rel="noopener"
+              >View my design work on Behance<span class="visually-hidden">
+                (opens in a new tab)</span
+              ></a
+            >
+          </div>
+
+          <div class="extra-card reveal">
+            <h2 class="subsection-heading">Off the Clock</h2>
+            <ul class="offclock">
               <li>
                 <svg
                   viewBox="0 0 24 24"
@@ -147,10 +583,15 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <polyline points="8 4 3 12 8 20"></polyline>
-                  <polyline points="16 4 21 12 16 20"></polyline>
+                  <rect x="2" y="7" width="20" height="11" rx="5"></rect>
+                  <path d="M7 11v3M5.5 12.5h3"></path>
+                  <circle cx="15.5" cy="11.5" r="0.8"></circle>
+                  <circle cx="17.5" cy="13.5" r="0.8"></circle>
                 </svg>
-                <span>HTML</span>
+                <p>
+                  <strong>Gamer since age 4.</strong> My first console was a
+                  GameCube, and these days I play on PC and PlayStation.
+                </p>
               </li>
               <li>
                 <svg
@@ -162,13 +603,10 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <path d="M8 3H4v4"></path>
-                  <path d="M20 3h-4v4"></path>
-                  <path d="M4 3l7 7"></path>
-                  <path d="M20 3l-7 7"></path>
-                  <circle cx="12" cy="16" r="4"></circle>
+                  <path d="M14.5 3.5l6 6L9 21l-6-6z"></path>
+                  <path d="M12 6l6 6"></path>
                 </svg>
-                <span>CSS</span>
+                <p><strong>Genji main</strong> in Overwatch.</p>
               </li>
               <li>
                 <svg
@@ -180,124 +618,31 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <polygon
-                    points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
-                  ></polygon>
+                  <rect x="2" y="5" width="20" height="14" rx="3"></rect>
+                  <polygon points="10 9 15 12 10 15 10 9"></polygon>
                 </svg>
-                <span>JavaScript</span>
-              </li>
-              <li>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <rect x="3" y="4" width="18" height="14" rx="1"></rect>
-                  <line x1="3" y1="9" x2="21" y2="9"></line>
-                  <line x1="7" y1="13" x2="14" y2="13"></line>
-                  <line x1="7" y1="16" x2="11" y2="16"></line>
-                </svg>
-                <span>WordPress</span>
-              </li>
-              <li>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <rect x="2" y="7" width="12" height="8" rx="1"></rect>
-                  <rect x="16" y="4" width="6" height="12" rx="1"></rect>
-                  <line x1="18" y1="18" x2="18" y2="20"></line>
-                </svg>
-                <span>Responsive Design</span>
-              </li>
-              <li>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <circle
-                    cx="12"
-                    cy="7"
-                    r="1.5"
-                    fill="currentColor"
-                    stroke="none"
-                  ></circle>
-                  <path d="M6 11l6 1.5 6-1.5"></path>
-                  <path d="M12 12.5v4"></path>
-                  <path d="M9 20l3-3.5 3 3.5"></path>
-                </svg>
-                <span>WCAG Accessibility</span>
-              </li>
-              <li>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <circle cx="12" cy="6" r="3"></circle>
-                  <rect x="6" y="12" width="6" height="6" rx="1"></rect>
-                  <polygon points="16 12 21 18 16 18"></polygon>
-                </svg>
-                <span>Figma</span>
-              </li>
-              <li>
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <circle cx="6" cy="6" r="2.5"></circle>
-                  <circle cx="6" cy="18" r="2.5"></circle>
-                  <circle cx="18" cy="12" r="2.5"></circle>
-                  <path d="M6 8.5v7"></path>
-                  <path d="M8.2 6.9l7.6 3.6"></path>
-                </svg>
-                <span>Git &amp; GitHub</span>
+                <p>
+                  <strong>YouTube</strong> is how I relax when I'm not gaming.
+                </p>
               </li>
             </ul>
           </div>
-          <div class="about-body reveal">
-            <p>
-              I'm a graduated web development student with a B.A.S. in Internet
-              &amp; Web Development at Arizona State University (4.0 GPA, Dean's
-              List x3) building on an A.A.S. in Web Design/Development from Rio
-              Salado College. I like the part of the job where a design comment
-              becomes a working interface&nbsp;- getting the spacing, the
-              states, and the breakpoints to actually hold up on a real phone.
-            </p>
-            <p>
-              Outside of school, I have spent two years tutoring high schoolers
-              through JavaScript and pre-calculus, which turned out to be its
-              own kind of front-end practice: taking something dense and making
-              it click for whoever's on the other side of it.
-            </p>
-            <p>
-              For the full breakdown of my work history and education, my resume
-              has the details&nbsp;- this page is just for the short version.
-            </p>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section section-alt cta-band">
+        <div class="wrap cta-inner reveal">
+          <h2 class="cta-heading">Hiring for a junior front-end role?</h2>
+          <p class="cta-text">
+            I'm open to on-site, hybrid, and remote roles, and I'd love to hear
+            about what your team is building.
+          </p>
+          <div class="hero-actions cta-actions">
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+            <a class="btn btn-ghost" href="Sebastian_Torres_Resume.pdf"
+              >Download Resume</a
+            >
           </div>
         </div>
       </section>
@@ -313,5 +658,6 @@
       ↑
     </button>
     <script src="js/index.js"></script>
+    <script src="js/about.js"></script>
   </body>
 </html>
