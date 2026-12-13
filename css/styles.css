@@ -2597,30 +2597,33 @@ body.is-loaded {
   font-size: inherit;
 }
 
-.bio-grid {
-  grid-template-columns: 1fr 20rem;
-  align-items: start;
-  gap: 4rem;
-}
+/* Desktop only: two-column About and Contact layouts */
+@media screen and (min-width: 1024px) {
+  .bio-grid {
+    grid-template-columns: 1fr 20rem;
+    align-items: start;
+    gap: 4rem;
+  }
 
-.principles {
-  grid-template-columns: repeat(4, 1fr);
-}
+  .principles {
+    grid-template-columns: repeat(4, 1fr);
+  }
 
-.contact-layout {
-  grid-template-columns: 22rem 1fr;
-  gap: 2.5rem;
-  max-width: 68rem;
-  margin-inline: auto;
-}
+  .contact-layout {
+    grid-template-columns: 22rem 1fr;
+    gap: 2.5rem;
+    max-width: 68rem;
+    margin-inline: auto;
+  }
 
-.contact-intro {
-  max-width: 44rem;
-  margin-inline: auto;
-}
+  .contact-intro {
+    max-width: 44rem;
+    margin-inline: auto;
+  }
 
-.faq-wrap .subsection-heading {
-  text-align: center;
+  .faq-wrap .subsection-heading {
+    text-align: center;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
