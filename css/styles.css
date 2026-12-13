@@ -1389,6 +1389,12 @@ body.is-loaded {
   text-underline-offset: 3px;
 }
 
+.contact-layout,
+.bio-grid,
+.principles {
+  grid-template-columns: 1fr;
+}
+
 @media screen and (min-width: 768px) {
   .about-photo {
     margin-inline: 0;
@@ -1472,6 +1478,10 @@ body.is-loaded {
   .contact-intro .contact-links {
     flex-direction: row;
     flex-wrap: wrap;
+  }
+
+  .principles {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
