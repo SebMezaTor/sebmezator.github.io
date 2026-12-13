@@ -1483,6 +1483,15 @@ body.is-loaded {
   .principles {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .primary-nav {
+    margin-left: auto;
+  }
+
+  .theme-toggle {
+    order: 1;
+    margin-left: 1.75rem;
+  }
 }
 
 @media screen and (min-width: 1024px) {

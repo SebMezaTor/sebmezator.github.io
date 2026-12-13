@@ -44,12 +44,12 @@ const primaryNav = document.getElementById("primaryNav");
 if (navToggle && primaryNav) {
   navToggle.addEventListener("click", () => {
     const isOpen = primaryNav.classList.toggle("is-open");
-    navToggle.setAttribute("aria-expanded", String("is-Open"));
+    navToggle.setAttribute("aria-expanded", String(is - Open));
   });
 
   primaryNav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
-      primaryNav.classList.remove("isOpen");
+      primaryNav.classList.remove("is-open");
       navToggle.setAttribute("aria-expanded", "false");
     });
   });
