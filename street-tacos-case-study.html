@@ -9,7 +9,7 @@
     />
     <meta
       name="description"
-      content="Case study for Good Eats, a responsive street tacos recipe page Sebastian Meza-Torres built from design mockups with semantic HTML and CSS."
+      content="Case study for Good Eats, a responsive street tacos recipe page I built from design mockups with semantic HTML and CSS, then upgraded with a JavaScript Cook Mode, timers, and checklist.."
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Good Eats Case Study - Sebastian Meza-Torres</title>
@@ -124,7 +124,9 @@
               </h1>
               <p class="hero-lede">
                 A responsive recipe page built from design mockups in HTML and
-                CSS, with no frameworks and no JavaScript.
+                CSS, then upgraded with vanilla JavaScript: a step-by-step Cook
+                Mode, built-in cooking timers, and a checklist that remembers
+                your progress.
               </p>
               <div class="hero-actions">
                 <a
@@ -155,7 +157,7 @@
               </div>
               <div>
                 <dt>Tools</dt>
-                <dd>HTML, CSS, VS Code, GitHub Pages</dd>
+                <dd>HTML, CSS, JavaScript, VS Code, GitHub Pages</dd>
               </div>
               <div>
                 <dt>Breakpoints</dt>
@@ -170,7 +172,7 @@
             <figure class="case-cover reveal">
               <img
                 src="Images/good-eats.webp"
-                alt="Good Eats recipe page for street tacos, showing a recipe photo and ingredient list"
+                alt="Good Eats Cook Mode open on the Marinate step, with a one-hour timer counting down"
                 width="800"
                 height="500"
               />
@@ -199,12 +201,17 @@
                 <a href="#build"><span class="nav-index">04</span>Build</a>
               </li>
               <li>
-                <a href="#challenges"
-                  ><span class="nav-index">05</span>Challenges</a
+                <a href="#javascript"
+                  ><span class="nav-index">05</span>JavaScript</a
                 >
               </li>
               <li>
-                <a href="#results"><span class="nav-index">06</span>Results</a>
+                <a href="#challenges"
+                  ><span class="nav-index">06</span>Challenges</a
+                >
+              </li>
+              <li>
+                <a href="#results"><span class="nav-index">07</span>Results</a>
               </li>
             </ol>
           </div>
@@ -233,7 +240,9 @@
                 The page covers everything a home cook needs for street tacos:
                 quick actions to save, share, print, or jump to the recipe, a
                 details bar, ingredients, step-by-step directions, side dish
-                suggestions with ratings, and an author footer.
+                suggestions with ratings, and an author footer. Later, I came
+                back to it and added JavaScript to make it genuinely useful
+                while you're cooking.
               </p>
             </div>
 
@@ -253,8 +262,13 @@
                   in a meaningful tag, with no validation errors.
                 </li>
                 <li>
-                  <strong>HTML and CSS only.</strong> Typography, shapes, SVG
-                  icons, and transitions, with no JavaScript.
+                  <strong>Start with HTML and CSS.</strong> The first version
+                  used no JavaScript, so the layout had to work on its own.
+                </li>
+                <li>
+                  <strong>Then make it useful in the kitchen.</strong> A second
+                  round added vanilla JavaScript for hands-free cooking, without
+                  changing the design.
                 </li>
               </ul>
             </div>
@@ -447,15 +461,123 @@
           </div>
         </section>
 
-        <!-- 05. Challenges -->
+        <!-- 05. JavaScript -->
         <section
           class="section case-section"
+          id="javascript"
+          aria-labelledby="javascriptHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="javascriptHeading">
+              <span class="section-index">05.</span>Adding JavaScript
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The first version matched the mockups, but it didn't help much
+                once you started cooking. The Save, Share, and Print icons were
+                links that went nowhere, and you had to keep scrolling back to
+                find your place and watch the clock yourself. I came back to the
+                page and added vanilla JavaScript, with no frameworks, and one
+                rule: the HTML stays the source of truth. Timers come from an
+                attribute on each step, and Cook Mode reads its steps straight
+                from the directions list.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>What I Added</h3>
+              <ul class="case-list">
+                <li>
+                  <strong>Cook Mode.</strong> A full-screen, step-by-step view
+                  built on the <code>&lt;dialog&gt;</code> element. It starts
+                  with an ingredient checklist, moves with buttons, arrow keys,
+                  or swipes, remembers which step you were on, and uses the
+                  Screen Wake Lock API to keep your phone screen on.
+                </li>
+                <li>
+                  <strong>Cooking timers.</strong> The Marinate and Cook the
+                  Meat steps get timers that count down on the page and in Cook
+                  Mode at the same time, then beep and show a message when time
+                  is up.
+                </li>
+                <li>
+                  <strong>A checklist that remembers.</strong> Every ingredient
+                  and step gets a checkbox. Checked items are saved in
+                  <code>localStorage</code>, so a refresh doesn't lose your
+                  place, and a Reset button clears them.
+                </li>
+                <li>
+                  <strong>Working Save, Share, and Print.</strong> The four
+                  action links became real buttons. Save remembers the recipe,
+                  Share opens your phone's share sheet or copies the link, Print
+                  uses print styles that hide everything but the recipe, and
+                  Jump to Recipe moves keyboard focus along with the scroll.
+                </li>
+                <li>
+                  <strong>Star ratings.</strong> The side dish stars became
+                  buttons you can click to leave your own rating, with a caption
+                  like "You rated it 4 out of 5."
+                </li>
+              </ul>
+            </div>
+
+            <figure class="case-figure reveal">
+              <img
+                src="Images/good-eats/cook-mode.webp"
+                alt="Cook Mode on step 2 of 4, Marinate, with a Cancel timer button and the countdown at 59:52"
+                loading="lazy"
+                width="1440"
+                height="600"
+              />
+              <figcaption>Cook Mode, one step at a time</figcaption>
+            </figure>
+
+            <figure class="case-figure case-figure-narrow reveal">
+              <img
+                src="Images/good-eats/checklist-timers.webp"
+                alt="Directions with the first step checked off and crossed out, a running timer on the Marinate step, and a Start 7-minute timer button on the next step"
+                loading="lazy"
+                width="1102"
+                height="1052"
+              />
+              <figcaption>Checked steps, a running timer, and Reset</figcaption>
+            </figure>
+
+            <figure class="case-figure reveal">
+              <img
+                src="Images/good-eats/star-ratings.webp"
+                alt="Side dishes with star ratings. Mexican Rice shows You rated it 4 out of 5, and the others show their averages with Tap to rate"
+                loading="lazy"
+                width="1516"
+                height="454"
+              />
+              <figcaption>Side dish ratings you can actually click</figcaption>
+            </figure>
+
+            <div class="case-block reveal">
+              <h3>Timers From the HTML</h3>
+              <p>
+                Adding a timer to any step takes one attribute. The script finds
+                every step that has it and builds the button, the countdown, and
+                the matching controls in Cook Mode.
+              </p>
+              <pre class="case-code"><code>&lt;li data-timer-minutes="60"&gt;
+  Marinate: Add the steak and let marinate in the fridge for 1-2 hours.
+&lt;/li&gt;</code></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06. Challenges -->
+        <section
+          class="section section-alt case-section"
           id="challenges"
           aria-labelledby="challengesHeading"
         >
           <div class="wrap case-body">
             <h2 class="section-heading reveal" id="challengesHeading">
-              <span class="section-index">05.</span>Challenges
+              <span class="section-index">06.</span>Challenges
             </h2>
 
             <div class="case-block reveal">
@@ -526,26 +648,86 @@
                 </figcaption>
               </figure>
             </div>
+
+            <div class="case-block reveal">
+              <h3>Timer Buttons Hidden on Phones</h3>
+              <p>
+                On a phone-sized screen, the new timer buttons showed up but
+                something was covering them. The cause was my own CSS from the
+                first version: a broad <code>label span::before</code> rule that
+                draws the hamburger icon for the menu also matched the text
+                spans inside my new checklist labels. Turning it off just for
+                the checklist fixed it, and taught me that broad selectors come
+                back to bite you when you add features later.
+              </p>
+              <pre class="case-code"><code>.check-item span::before,
+.check-item span::after {
+  content: none;
+}</code></pre>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Messages Stuck Behind Cook Mode</h3>
+              <p>
+                Small pop-up messages like "Link copied" and "Time's up" worked
+                on the page, but disappeared while Cook Mode was open. A modal
+                <code>&lt;dialog&gt;</code> sits in the browser's top layer,
+                above everything else, no matter how high the
+                <code>z-index</code>. The fix was to move the message inside the
+                open dialog before showing it.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Timers That Fall Behind</h3>
+              <p>
+                Browsers slow down <code>setInterval</code> in background tabs
+                to save battery, so a timer that just subtracts one second per
+                tick drifts if you switch apps while the meat marinates. Each
+                timer saves the time it should end and works out what's left
+                from the clock on every tick, so it's correct the moment you
+                come back.
+              </p>
+              <pre class="case-code"><code>endTime = Date.now() + duration;
+
+function tick() {
+  remaining = endTime - Date.now();
+}</code></pre>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Alarms That Couldn't Make Sound</h3>
+              <p>
+                Browsers block sound until a person interacts with the page, so
+                a beep that starts on its own an hour later can get silenced.
+                The audio is set up when you press Start, which counts as an
+                interaction, and is reused when the timer ends. The same goes
+                for the screen lock: phones drop it when you switch apps, so
+                Cook Mode asks for it again when you come back.
+              </p>
+            </div>
           </div>
         </section>
 
-        <!-- 06. Results -->
+        <!-- 07. Results -->
         <section
-          class="section section-alt case-section"
+          class="section case-section"
           id="results"
           aria-labelledby="resultsHeading"
         >
           <div class="wrap case-body">
             <h2 class="section-heading reveal" id="resultsHeading">
-              <span class="section-index">06.</span>Results &amp; Looking Back
+              <span class="section-index">07.</span>Results &amp; Looking Back
             </h2>
 
             <div class="case-block reveal">
               <p>
                 The finished page follows the mockups at all three breakpoints
-                and is live on GitHub Pages, built entirely with HTML and CSS.
-                It's one of my earlier projects, and looking back at it shows
-                how much my approach to layout has changed.
+                and is live on GitHub Pages. It started as one of my earliest
+                HTML and CSS projects, and coming back to add JavaScript showed
+                me how much my approach has changed, from nudging layouts into
+                place to building features that people can actually use while
+                they cook.
               </p>
             </div>
 
@@ -569,9 +751,9 @@
               <li>
                 <h3>Next Improvements</h3>
                 <p>
-                  Reuse one SVG for the repeated star icons, and give each
-                  rating a text alternative like "4 out of 5 stars" for screen
-                  readers.
+                  Add a servings scaler that updates every ingredient amount,
+                  and reuse one SVG for the repeated star icons instead of
+                  copying it for each rating.
                 </p>
               </li>
             </ul>

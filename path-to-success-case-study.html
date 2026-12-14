@@ -9,7 +9,7 @@
     />
     <meta
       name="description"
-      content="Case study for Path to Success, a responsive life-coaching website Sebastian Meza-Torres built from design mockups with semantic HTML and CSS Grid."
+      content="Case study for Path to Success, a responsive life-coaching website I built from design mockups with semantic HTML and CSS Grid, then made bookable with JavaScript."
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Path to Success Case Study - Sebastian Meza-Torres</title>
@@ -124,8 +124,9 @@
               </h1>
               <p class="hero-lede">
                 A colorful, single-page website for a life-coaching business,
-                built from design mockups across four breakpoints with HTML and
-                CSS.
+                built from design mockups across four breakpoints, then brought
+                to life with JavaScript: a four-step booking flow, a quiz that
+                recommends a service, and a working mobile menu.
               </p>
               <div class="hero-actions">
                 <a
@@ -156,7 +157,7 @@
               </div>
               <div>
                 <dt>Tools</dt>
-                <dd>HTML, CSS, VS Code, GitHub Pages</dd>
+                <dd>HTML, CSS, JavaScript, VS Code, GitHub Pages</dd>
               </div>
               <div>
                 <dt>Breakpoints</dt>
@@ -171,7 +172,7 @@
             <figure class="case-cover reveal">
               <img
                 src="Images/path-to-success.webp"
-                alt="Path to Success life-coaching website showing service cards for one-on-one and group coaching"
+                alt="Path to Success booking pop-up on step 2, showing days and 30-minute time slots"
                 width="800"
                 height="500"
               />
@@ -204,12 +205,17 @@
                 >
               </li>
               <li>
-                <a href="#challenges"
-                  ><span class="nav-index">05</span>Challenges</a
+                <a href="#javascript"
+                  ><span class="nav-index">05</span>JavaScript</a
                 >
               </li>
               <li>
-                <a href="#results"><span class="nav-index">06</span>Results</a>
+                <a href="#challenges"
+                  ><span class="nav-index">06</span>Challenges</a
+                >
+              </li>
+              <li>
+                <a href="#results"><span class="nav-index">07</span>Results</a>
               </li>
             </ol>
           </div>
@@ -238,7 +244,9 @@
                 I was given the content, a set of design mockups, a style guide
                 with fonts and colors, and the service icons. My job was to
                 build the page from scratch in HTML and CSS, match the mockups
-                at four breakpoints, and publish it with GitHub Pages.
+                at four breakpoints, and publish it with GitHub Pages. Later, I
+                came back and added JavaScript so visitors could actually book
+                the free consultation the page keeps asking them to take.
               </p>
             </div>
 
@@ -261,6 +269,11 @@
                   <strong>Organized CSS.</strong> A clearly labeled stylesheet:
                   imported fonts, reset, root variables, mobile-first base
                   styles, then one media query per breakpoint.
+                </li>
+                <li>
+                  <strong>Make it bookable.</strong> Turn "Schedule Now" into a
+                  real booking flow, and help undecided visitors find the right
+                  service.
                 </li>
               </ul>
             </div>
@@ -486,15 +499,163 @@
           </div>
         </section>
 
-        <!-- 05. Challenges -->
+        <!-- 05. JavaScript -->
         <section
           class="section case-section"
+          id="javascript"
+          aria-labelledby="javascriptHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="javascriptHeading">
+              <span class="section-index">05.</span>Adding JavaScript
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                The first version looked like the mockups but stopped at the
+                most important moment: "Schedule Now" was a link to nowhere, and
+                on phones the "Menu" tab was just a label, so the navigation
+                couldn't be opened. When I returned to add vanilla JavaScript, I
+                wanted the existing HTML to drive everything instead of copying
+                it into the script.The booking flow and the quiz read every
+                service from the service cards and every price from the pricing
+                tables, so updating the HTML updates them too.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>What I Added</h3>
+              <ul class="case-list">
+                <li>
+                  <strong>A four-step booking flow.</strong> Schedule Now opens
+                  a pop-up where you pick a service, choose a day and a
+                  30-minute time slot, enter your details with live error
+                  messages and a character counter, and review everything with
+                  an Edit link on each line.
+                </li>
+                <li>
+                  <strong>Add to calendar.</strong> The confirmation screen
+                  creates a real <code>.ics</code> file that opens in Apple
+                  Calendar, Google Calendar, or Outlook.
+                </li>
+                <li>
+                  <strong>A booking that sticks around.</strong> The booking is
+                  saved in <code>localStorage</code>, so after a refresh a
+                  banner still shows your consultation with Reschedule and
+                  Cancel buttons, and Schedule Now becomes Manage Booking. Past
+                  bookings clear themselves.
+                </li>
+                <li>
+                  <strong>"Find Your Path" quiz.</strong> Three questions about
+                  your focus, how you like to learn, and your budget. It
+                  recommends a service and the best package within that budget,
+                  says so honestly when nothing fits, and can open the booking
+                  flow with that service already picked.
+                </li>
+                <li>
+                  <strong>A working mobile menu.</strong> The "Menu" tab became
+                  a real button that opens the links and closes when you pick
+                  one, click outside, or press Escape.
+                </li>
+                <li>
+                  <strong>Built for keyboards and screen readers.</strong> The
+                  pop-ups use <code>&lt;dialog&gt;</code>, focus moves to the
+                  title of each new step so screen readers announce it, and
+                  focus returns to the button you started from.
+                </li>
+              </ul>
+            </div>
+
+            <figure class="case-figure case-figure-narrow reveal">
+              <img
+                src="Images/path-to-success/js-quiz.webp"
+                alt="Quiz result recommending Career Coaching, noting the most affordable option is the Single Session at $150, with See It on the Page and Book a Free Consultation buttons"
+                loading="lazy"
+                width="1120"
+                height="1032"
+              />
+              <figcaption>
+                The quiz recommends a service and a package
+              </figcaption>
+            </figure>
+
+            <div class="case-gallery reveal">
+              <figure class="case-figure">
+                <img
+                  src="Images/path-to-success/js-details.webp"
+                  alt="Step 3 of 4, Tell us about yourself, with an email error that says Enter an email like name@example.com"
+                  loading="lazy"
+                  width="1120"
+                  height="1400"
+                />
+                <figcaption>Live error messages on step 3</figcaption>
+              </figure>
+              <figure class="case-figure">
+                <img
+                  src="Images/path-to-success/js-review.webp"
+                  alt="Step 4 of 4, Review your booking, listing service, time, name, email, and goals, each with an Edit link"
+                  loading="lazy"
+                  width="1120"
+                  height="1152"
+                />
+                <figcaption>Review with an Edit link on every line</figcaption>
+              </figure>
+            </div>
+
+            <figure class="case-figure case-figure-narrow reveal">
+              <img
+                src="Images/path-to-success/js-confirm.webp"
+                alt="Confirmation that says You're booked, Ana, for Monday, December 14 at 2:00 PM, with Add to Calendar and Done buttons"
+                loading="lazy"
+                width="1120"
+                height="784"
+              />
+              <figcaption>Confirmation with a real calendar file</figcaption>
+            </figure>
+
+            <figure class="case-figure reveal">
+              <img
+                src="Images/path-to-success/js-banner.webp"
+                alt="Take the First Step section with a Manage Booking button and a banner showing the upcoming consultation with Reschedule and Cancel buttons"
+                loading="lazy"
+                width="1600"
+                height="416"
+              />
+              <figcaption>
+                The saved booking, still there after a refresh
+              </figcaption>
+            </figure>
+
+            <div class="case-block reveal">
+              <h3>Reading Services From the Page</h3>
+              <p>
+                Instead of copying seven services and their prices into the
+                script, the code reads them from the HTML the page already has.
+              </p>
+              <pre
+                class="case-code"
+              ><code>const categories = [...document.querySelectorAll("#services &gt; section")].map(
+  (section) =&gt; ({
+    name: section.querySelector("h3").textContent.trim(),
+    services: [...section.querySelectorAll(".service")].map((card) =&gt; ({
+      name: card.querySelector("h4").textContent.trim(),
+      card,
+    })),
+  }),
+);</code></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06. Challenges -->
+        <section
+          class="section section-alt case-section"
           id="challenges"
           aria-labelledby="challengesHeading"
         >
           <div class="wrap case-body">
             <h2 class="section-heading reveal" id="challengesHeading">
-              <span class="section-index">05.</span>Challenges
+              <span class="section-index">06.</span>Challenges
             </h2>
 
             <div class="case-block reveal">
@@ -619,18 +780,81 @@
                 <figcaption>Schedule Now beside the paragraph</figcaption>
               </figure>
             </div>
+
+            <div class="case-block reveal">
+              <h3>Clicks That Counted Twice</h3>
+              <p>
+                In my first version, each booking step added its own event
+                listeners every time it appeared. Reviewing the code, I realized
+                that going back and forth between steps would stack up copies,
+                so one click could run the same code more than once. I switched
+                to event delegation: one listener on the pop-up, added once,
+                that checks which step is showing before doing anything.
+              </p>
+              <pre
+                class="case-code"
+              ><code>booking.modal.body.addEventListener("change", (event) =&gt; {
+  if (booking.step !== 1) return;
+  // handle the day and time choices
+});</code></pre>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>A Pop-Up Inside a Pop-Up</h3>
+              <p>
+                The quiz can open the booking flow, which means two pop-ups at
+                once. When the booking closed, focus tried to go back to a
+                button inside the quiz that had already closed, and the page
+                behind could scroll while a pop-up was still open. Now a pop-up
+                opened from another one hands focus back to whatever opened the
+                first one, and the page only unlocks when the last pop-up
+                closes.
+              </p>
+              <pre
+                class="case-code"
+              ><code>dialog.addEventListener("close", () =&gt; {
+  if (document.querySelector("dialog[open]")) return;
+  document.documentElement.classList.remove("modal-open");
+  modal.opener.focus();
+});</code></pre>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>A Pop-Up That Collapsed in Safari</h3>
+              <p>
+                Everything worked in Chrome, but in Safari the quiz opened as a
+                thin strip with the answers squeezed into a tiny scrolling box.
+                The scrolling area used <code>flex: 1</code>, which Safari
+                treats as "start at zero height" when the pop-up has no fixed
+                height. Changing it to <code>flex: 1 1 auto</code> lets it start
+                at its real height and only shrink when the screen runs out of
+                room. Now I test in more than one browser.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Icons That Only Broke Online</h3>
+              <p>
+                The service icons showed up on my computer but not on the live
+                site. The folder was named <code>Images</code> while the HTML
+                pointed to <code>images</code>. My Mac treats those as the same
+                name, but GitHub Pages doesn't. Renaming the folder only by its
+                capitalization didn't register with Git, so I renamed it to a
+                temporary name and back in two separate commits.
+              </p>
+            </div>
           </div>
         </section>
 
-        <!-- 06. Results -->
+        <!-- 07. Results -->
         <section
-          class="section section-alt case-section"
+          class="section case-section"
           id="results"
           aria-labelledby="resultsHeading"
         >
           <div class="wrap case-body">
             <h2 class="section-heading reveal" id="resultsHeading">
-              <span class="section-index">06.</span>Results &amp; Looking Back
+              <span class="section-index">07.</span>Results &amp; Looking Back
             </h2>
 
             <div class="case-block reveal">
@@ -638,17 +862,18 @@
                 The finished page follows the mockups at all four breakpoints
                 and is live on GitHub Pages. Most of the responsive behavior
                 comes from CSS Grid, with a few <code>grid-column</code> rules
-                doing much of the work.
+                doing much of the work. With JavaScript, it went from a page
+                that describes a free consultation to one where you can actually
+                book it.
               </p>
             </div>
 
             <ul class="case-cards reveal">
               <li>
-                <h3>A Working Mobile Menu</h3>
+                <h3>A Real Calendar</h3>
                 <p>
-                  Below 950px, "Menu" is a label rather than a button. Today I'd
-                  make it a real toggle so phone visitors can use the navigation
-                  too.
+                  I'd connect the booking flow to a scheduling service, so taken
+                  time slots are real and confirmation emails actually go out.
                 </p>
               </li>
               <li>

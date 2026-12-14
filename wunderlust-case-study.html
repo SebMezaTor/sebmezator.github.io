@@ -5,11 +5,11 @@
     <meta name="author" content="Sebastian Meza-Torres" />
     <meta
       name="keywords"
-      content="Wunderlust Majorca, Case Study, Accessibility, SEO, Open Graph, Responsive CSS, HTML, Portfolio."
+      content="Wunderlust Majorca, Case Study, Accessibility, SEO, Open Graph, Responsive CSS, HTML, JavaScript, Weather API, Portfolio."
     />
     <meta
       name="description"
-      content="Case study for Wunderlust Majorca, a travel landing page Sebastian Meza-Torres built in three stages: accessible HTML, SEO and social meta tags, and responsive CSS."
+      content="Case study for Wunderlust Majorca, a travel landing page I built in stages: accessible HTML, SEO and social meta tags, responsive CSS, and JavaScript with live weather data."
     />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wunderlust Majorca Case Study - Sebastian Meza-Torres</title>
@@ -21,143 +21,147 @@
     />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
-</html>
 
-<body>
-  <a class="skip-link" href="#main">Skip to Content</a>
-  <div class="scroll-progress" id="scrollProgress"></div>
+  <body>
+    <a class="skip-link" href="#main">Skip to Content</a>
+    <div class="scroll-progress" id="scrollProgress"></div>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a
-        class="logo"
-        href="index.html"
-        aria-label="Sebastian Meza-Torres, home"
-      >
-        <span class="logo-bracket">&lt;</span>SMT<span class="logo-bracket"
-          >/&gt;</span
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a
+          class="logo"
+          href="index.html"
+          aria-label="Sebastian Meza-Torres, home"
         >
-      </a>
+          <span class="logo-bracket">&lt;</span>SMT<span class="logo-bracket"
+            >/&gt;</span
+          >
+        </a>
 
-      <button
-        class="nav-toggle"
-        id="navToggle"
-        aria-expanded="false"
-        aria-controls="primaryNav"
-      >
-        <span class="visually-hidden">Menu</span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
-
-      <button
-        class="theme-toggle"
-        id="themeToggle"
-        aria-label="Toggle dark mode"
-        aria-pressed="false"
-      >
-        <svg
-          class="icon-sun"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
         >
-          <circle cx="12" cy="12" r="4"></circle>
-          <path
-            d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
-          ></path>
-        </svg>
-        <svg
-          class="icon-moon"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+          <span class="visually-hidden">Menu</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
         >
-          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
-        </svg>
-      </button>
+          <svg
+            class="icon-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+            ></path>
+          </svg>
+          <svg
+            class="icon-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
 
-      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
-        <ol>
-          <li>
-            <a href="about.html"><span class="nav-index">01</span>About</a>
-          </li>
-          <li>
-            <a href="index.html#work"><span class="nav-index">02</span>Work</a>
-          </li>
-          <li>
-            <a href="contact.html"><span class="nav-index">03</span>Contact</a>
-          </li>
-        </ol>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <article class="case-study" aria-labelledby="caseTitle">
-      <!-- Case Study Hero -->
-      <div class="case-hero">
-        <div class="wrap case-hero-inner">
-          <nav class="breadcrumb reveal" aria-label="Breadcrumb">
-            <ol>
-              <li><a href="index.html">Home</a></li>
-              <li><a href="index.html#work">Work</a></li>
-              <li><span aria-current="page">Wunderlust Majorca</span></li>
-            </ol>
-          </nav>
-
-          <div class="case-hero-copy reveal">
-            <p class="eyebrow">Travel Landing Page • Case Study</p>
-            <h1 class="case-title scramble" id="caseTitle">
-              Wunderlust Majorca
-            </h1>
-            <p class="hero-lede">
-              A destination page for a travel company, built in three stages:
-              accessible HTML, SEO and social sharing, then responsive CSS from
-              mockups.
-            </p>
-            <div class="hero-actions">
-              <a
-                class="btn btn-primary"
-                href="https://sebmezator.github.io/Wunderlust/wunderlust-majorca"
-                target="_blank"
-                rel="noopener"
-                >View Live Site<span class="visually-hidden">
-                  (opens in a new tab)</span
-                ></a
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+          <ol>
+            <li>
+              <a href="about.html"><span class="nav-index">01</span>About</a>
+            </li>
+            <li>
+              <a href="index.html#work"
+                ><span class="nav-index">02</span>Work</a
               >
-              <a
-                class="btn btn-ghost"
-                href="https://github.com/sebmezator/Wunderlust"
-                target="_blank"
-                rel="noopener"
-                >View Code<span class="visually-hidden">
-                  on GitHub (opens in a new tab)</span
-                ></a
+            </li>
+            <li>
+              <a href="contact.html"
+                ><span class="nav-index">03</span>Contact</a
               >
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article class="case-study" aria-labelledby="caseTitle">
+        <!-- Case Study Hero -->
+        <div class="case-hero">
+          <div class="wrap case-hero-inner">
+            <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+              <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#work">Work</a></li>
+                <li><span aria-current="page">Wunderlust Majorca</span></li>
+              </ol>
+            </nav>
+
+            <div class="case-hero-copy reveal">
+              <p class="eyebrow">Travel Landing Page • Case Study</p>
+              <h1 class="case-title scramble" id="caseTitle">
+                Wunderlust Majorca
+              </h1>
+              <p class="hero-lede">
+                A destination page for a travel company, built in stages:
+                accessible HTML, SEO and social sharing, and responsive CSS from
+                mockups, then finished with JavaScript: live weather, a photo
+                lightbox, and a trip planner.
+              </p>
+              <div class="hero-actions">
+                <a
+                  class="btn btn-primary"
+                  href="https://sebmezator.github.io/Wunderlust/wunderlust-majorca"
+                  target="_blank"
+                  rel="noopener"
+                  >View Live Site<span class="visually-hidden">
+                    (opens in a new tab)</span
+                  ></a
+                >
+                <a
+                  class="btn btn-ghost"
+                  href="https://github.com/sebmezator/Wunderlust"
+                  target="_blank"
+                  rel="noopener"
+                  >View Code<span class="visually-hidden">
+                    on GitHub (opens in a new tab)</span
+                  ></a
+                >
+              </div>
             </div>
-          </div>
 
-           <dl class="facts-list reveal">
+            <dl class="facts-list reveal">
               <div>
                 <dt>Role</dt>
                 <dd>Front-End Developer</dd>
               </div>
               <div>
                 <dt>Tools</dt>
-                <dd>HTML, CSS, VS Code, GitHub Pages</dd>
+                <dd>HTML, CSS, JavaScript, VS Code, GitHub Pages</dd>
               </div>
               <div>
                 <dt>Focus</dt>
-                <dd>Accessibility, SEO, Responsive CSS</dd>
+                <dd>Accessibility, SEO, Responsive CSS, JavaScript</dd>
               </div>
               <div>
                 <dt>Screens</dt>
@@ -168,7 +172,7 @@
             <figure class="case-cover reveal">
               <img
                 src="Images/wunderlust-majorca.webp"
-                alt="Wunderlust travel site showing coastal photography of Majorca"
+                alt="Wunderlust Majorca page showing a live weather card for Palma with a 5-day forecast"
                 width="800"
                 height="500"
               />
@@ -176,7 +180,7 @@
           </div>
         </div>
 
-         <!-- Table of Contents -->
+        <!-- Table of Contents -->
         <nav class="case-toc" aria-label="Case study sections">
           <div class="wrap">
             <ol>
@@ -199,14 +203,17 @@
                 >
               </li>
               <li>
-                <a href="#challenges"
-                  ><span class="nav-index">05</span>Challenges</a
+                <a href="#javascript"
+                  ><span class="nav-index">05</span>JavaScript</a
                 >
               </li>
               <li>
-                <a href="#results"
-                  ><span class="nav-index">06</span>Results</a
+                <a href="#challenges"
+                  ><span class="nav-index">06</span>Challenges</a
                 >
+              </li>
+              <li>
+                <a href="#results"><span class="nav-index">07</span>Results</a>
               </li>
             </ol>
           </div>
@@ -225,16 +232,17 @@
 
             <div class="case-block reveal">
               <p>
-                Wunderlust Travel helps people plan trips to destinations
-                across Spain. This page introduces Majorca, an island known
-                for turquoise water and hidden coves. It helps visitors plan
-                their trip, read traveler testimonials, learn quick facts
-                about the island, and get in touch through a contact form.
+                Wunderlust Travel helps people plan trips to destinations across
+                Spain. This page introduces Majorca, an island known for
+                turquoise water and hidden coves. It helps visitors plan their
+                trip, read traveler testimonials, learn quick facts about the
+                island, and get in touch through a contact form.
               </p>
               <p>
-                I built the page in three stages, each focused on a different
-                skill. The content, photos, brand guide, and mockups were
-                provided.
+                I built the page in stages, each focused on a different skill.
+                The content, photos, brand guide, and mockups were provided.
+                After the first three, I added a fourth stage of my own:
+                JavaScript.
               </p>
             </div>
 
@@ -242,9 +250,9 @@
               <li>
                 <h3>Accessible HTML</h3>
                 <p>
-                  Code the content as semantic, validated HTML with a skip
-                  link, an accessible form, and art-directed responsive
-                  images. No CSS at all.
+                  Code the content as semantic, validated HTML with a skip link,
+                  an accessible form, and art-directed responsive images. No CSS
+                  at all.
                 </p>
               </li>
               <li>
@@ -262,11 +270,18 @@
                   from 320px up, without changing a single line of the HTML.
                 </p>
               </li>
+              <li>
+                <h3>JavaScript</h3>
+                <p>
+                  Add live weather from a public API, a photo lightbox, and a
+                  trip-planning form that checks itself as you type.
+                </p>
+              </li>
             </ol>
           </div>
         </section>
 
-         <!-- 02. Accessible HTML -->
+        <!-- 02. Accessible HTML -->
         <section
           class="section section-alt case-section"
           id="html"
@@ -293,8 +308,8 @@
                   <strong>Accessible form.</strong> Every input has a matching
                   <code>&lt;label&gt;</code>, the contact method radio buttons
                   are grouped in a <code>&lt;fieldset&gt;</code> with a
-                  <code>&lt;legend&gt;</code>, and <code>autocomplete</code>
-                  and <code>required</code> help people fill it out faster.
+                  <code>&lt;legend&gt;</code>, and <code>autocomplete</code> and
+                  <code>required</code> help people fill it out faster.
                 </li>
                 <li>
                   <strong>Art-directed images.</strong> The logo, Majorca
@@ -327,8 +342,8 @@
 
             <div class="case-block reveal">
               <p>
-                Next, I took an existing version of the page and cleaned it
-                up. I corrected heading levels until the outline matched the
+                Next, I took an existing version of the page and cleaned it up.
+                I corrected heading levels until the outline matched the
                 intended structure, added and edited alt text where it was
                 needed, and filled in the <code>&lt;head&gt;</code>.
               </p>
@@ -338,9 +353,9 @@
                   keywords, author, viewport, and search engine indexing.
                 </li>
                 <li>
-                  <strong>Open Graph tags</strong> so links shared on
-                  Facebook, LinkedIn, and messaging apps show a title,
-                  description, and image.
+                  <strong>Open Graph tags</strong> so links shared on Facebook,
+                  LinkedIn, and messaging apps show a title, description, and
+                  image.
                 </li>
                 <li>
                   <strong>A Twitter large image card</strong> so shared links
@@ -355,7 +370,9 @@
 
             <div class="case-block reveal">
               <h3>A Few of the Tags</h3>
-              <pre class="case-code"><code>&lt;meta property="og:title" content="Wunderlust Travel: Majorca"&gt;
+              <pre
+                class="case-code"
+              ><code>&lt;meta property="og:title" content="Wunderlust Travel: Majorca"&gt;
 &lt;meta property="og:type" content="website"&gt;
 &lt;meta property="og:image" content="images/majorca-cove.png"&gt;
 
@@ -380,17 +397,15 @@
 
             <div class="case-block reveal">
               <p>
-                For the final stage, I wrote the full stylesheet for a
-                provided HTML file. The rule was that the CSS had to work with
-                the HTML exactly as given, so every layout change came from
-                selectors and styles alone. I started from a CSS reset, built
-                the phone layout first, and added breakpoints at 600px and
-                950px.
+                For the final stage, I wrote the full stylesheet for a provided
+                HTML file. The rule was that the CSS had to work with the HTML
+                exactly as given, so every layout change came from selectors and
+                styles alone. I started from a CSS reset, built the phone layout
+                first, and added breakpoints at 600px and 950px.
               </p>
               <p>
                 The brand guide called for Molle, a flowing script, on the
-                headings and Montserrat for everything else, with this
-                palette:
+                headings and Montserrat for everything else, with this palette:
               </p>
               <ul class="swatch-list" aria-label="Wunderlust color palette">
                 <li>
@@ -467,7 +482,9 @@
                   width="1600"
                   height="950"
                 />
-                <figcaption>Large (950px): text beside the photo grid</figcaption>
+                <figcaption>
+                  Large (950px): text beside the photo grid
+                </figcaption>
               </figure>
             </div>
 
@@ -489,29 +506,186 @@
           </div>
         </section>
 
-         <!-- 05. Challenges -->
+        <!-- 05. JavaScript -->
         <section
           class="section case-section"
+          id="javascript"
+          aria-labelledby="javascriptHeading"
+        >
+          <div class="wrap case-body">
+            <h2 class="section-heading reveal" id="javascriptHeading">
+              <span class="section-index">05.</span>Adding JavaScript
+            </h2>
+
+            <div class="case-block reveal">
+              <p>
+                Three stages in, the page looked finished but behaved like a
+                printed brochure. The contact form sent visitors off to another
+                website, the photos couldn't be enlarged, and nothing on the
+                page felt current. The fourth stage fixed that while keeping the
+                spirit of the CSS stage: apart from one script tag, the HTML
+                barely changed. The weather card, the lightbox, and the new trip
+                details are all built by the script and styled to match the
+                brand.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>What I Added</h3>
+              <ul class="case-list">
+                <li>
+                  <strong>Right Now in Palma.</strong> A weather card with
+                  current conditions, a 5-day forecast, humidity, wind, and the
+                  sea temperature, pulled from the free Open-Meteo API. It also
+                  shows Majorca's local time compared to yours, a &deg;F/&deg;C
+                  switch that remembers your choice, and a line like "Great
+                  beach weather" that changes with the forecast.
+                </li>
+                <li>
+                  <strong>Smart loading.</strong> The weather only loads when
+                  you scroll near it, is saved for 30 minutes so return visits
+                  don't fetch it again, shows placeholder shapes while it waits,
+                  and offers a Try Again button if the service is down.
+                </li>
+                <li>
+                  <strong>A trip planner that checks itself.</strong> Picking
+                  Text or Phone as your contact method makes the phone number
+                  required and email optional. Phone numbers format themselves,
+                  and friendly messages replace the browser's error pop-ups.
+                </li>
+                <li>
+                  <strong>A live cost estimate.</strong> New trip details for
+                  travelers, nights, and a budget slider feed an estimate that
+                  counts up as you change them, broken down into flights, stay,
+                  and the season. A bar compares it to your budget and suggests
+                  a cheaper winter trip when you're over.
+                </li>
+                <li>
+                  <strong>A confirmation instead of a redirect.</strong>
+                  Submitting shows a request number, a summary of the trip, and
+                  how you'll be contacted. Progress is saved along the way, so a
+                  refresh never wipes the form.
+                </li>
+                <li>
+                  <strong>A photo lightbox.</strong> The three Majorca photos
+                  open full screen, with arrows, arrow keys, and swiping, and
+                  captions taken from their alt text.
+                </li>
+              </ul>
+            </div>
+
+            <figure class="case-figure reveal">
+              <img
+                src="Images/wunderlust/js-weather.webp"
+                alt="Weather card showing 72 degrees and mainly clear, local time 8 hours ahead, humidity, wind, sea temperature, a beach verdict, and a 5-day forecast"
+                loading="lazy"
+                width="1600"
+                height="824"
+              />
+              <figcaption>
+                Live conditions in Palma from the Open-Meteo API
+              </figcaption>
+            </figure>
+
+            <figure class="case-figure reveal">
+              <img
+                src="Images/wunderlust/js-estimate.webp"
+                alt="Trip details with 2 travelers and 6 nights beside an estimate of about $4,750 for Majorca in summer, with a red bar showing $1,750 over a $3,000 budget"
+                loading="lazy"
+                width="1600"
+                height="614"
+              />
+              <figcaption>The estimate updates as you plan</figcaption>
+            </figure>
+
+            <div class="case-gallery reveal">
+              <figure class="case-figure">
+                <img
+                  src="Images/wunderlust/js-errors.webp"
+                  alt="Contact form with Please fix 5 fields below at the top and a message under each empty field"
+                  loading="lazy"
+                  width="1600"
+                  height="1274"
+                />
+                <figcaption>Friendly messages instead of pop-ups</figcaption>
+              </figure>
+              <figure class="case-figure">
+                <img
+                  src="Images/wunderlust/js-contact.webp"
+                  alt="Text selected as the contact method, with email now optional and the phone number required and formatted as (480) 555-1234"
+                  loading="lazy"
+                  width="770"
+                  height="600"
+                />
+                <figcaption>Choosing Text makes the phone required</figcaption>
+              </figure>
+            </div>
+
+            <figure class="case-figure reveal">
+              <img
+                src="Images/wunderlust/js-confirm.webp"
+                alt="Confirmation saying Thanks, Ana, your trip request is in, with destination, season, travelers, nights, and estimate"
+                loading="lazy"
+                width="1600"
+                height="638"
+              />
+              <figcaption>
+                A confirmation instead of leaving the page
+              </figcaption>
+            </figure>
+
+            <figure class="case-figure reveal">
+              <img
+                src="Images/wunderlust/js-lightbox.webp"
+                alt="Lightbox showing a turquoise cove full screen, labeled Photo 2 of 3, with previous and next arrows"
+                loading="lazy"
+                width="1600"
+                height="1105"
+              />
+              <figcaption>The photo lightbox</figcaption>
+            </figure>
+
+            <div class="case-block reveal">
+              <h3>Two Requests at Once</h3>
+              <p>
+                The forecast and the sea temperature come from two different
+                Open-Meteo services. Both requests run at the same time, and
+                <code>Promise.allSettled</code> lets the sea temperature fail on
+                its own without taking the forecast down with it.
+              </p>
+              <pre
+                class="case-code"
+              ><code>const [forecast, marine] = await Promise.allSettled([
+  fetchJSON(FORECAST_URL, controller.signal),
+  fetchJSON(MARINE_URL, controller.signal),
+]);</code></pre>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06. Challenges -->
+        <section
+          class="section section-alt case-section"
           id="challenges"
           aria-labelledby="challengesHeading"
         >
           <div class="wrap case-body">
             <h2 class="section-heading reveal" id="challengesHeading">
-              <span class="section-index">05.</span>Challenges
+              <span class="section-index">06.</span>Challenges
             </h2>
 
             <div class="case-block reveal">
               <h3>The Contact Form Grid</h3>
               <p>
                 This was the hardest part. On phones, the form is one long
-                column. On large screens, the mockup splits it into three:
-                names on the left, contact method, email, and phone in the
-                middle, and the dropdowns and Submit button on the right.
-                Because I couldn't change the HTML, I had to work with the
-                three groups it already had. I turned the form into a
-                three-column grid at 950px, placed the middle group with
-                <code>grid-column: 2 / 3</code>, and adjusted spacing until
-                the fields lined up.
+                column. On large screens, the mockup splits it into three: names
+                on the left, contact method, email, and phone in the middle, and
+                the dropdowns and Submit button on the right. Because I couldn't
+                change the HTML, I had to work with the three groups it already
+                had. I turned the form into a three-column grid at 950px, placed
+                the middle group with
+                <code>grid-column: 2 / 3</code>, and adjusted spacing until the
+                fields lined up.
               </p>
               <figure class="case-figure">
                 <img
@@ -529,10 +703,10 @@
               <h3>Getting the Testimonial Quotes to Show</h3>
               <p>
                 The testimonials were already in <code>&lt;q&gt;</code>
-                elements, but no quotation marks appeared. It took me a while
-                to figure out why: the CSS reset sets
-                <code>quotes: none</code>, which removes them. I added the
-                curly quotes back myself:
+                elements, but no quotation marks appeared. It took me a while to
+                figure out why: the CSS reset sets
+                <code>quotes: none</code>, which removes them. I added the curly
+                quotes back myself:
               </p>
               <pre class="case-code"><code>q {
   font-style: italic;
@@ -554,7 +728,9 @@ q::after {
                   width="1600"
                   height="650"
                 />
-                <figcaption>Curly quotes restored on every testimonial</figcaption>
+                <figcaption>
+                  Curly quotes restored on every testimonial
+                </figcaption>
               </figure>
             </div>
 
@@ -562,12 +738,12 @@ q::after {
               <h3>The Header Grid</h3>
               <p>
                 The header changes the most between screen sizes. On phones,
-                it's a two-column grid with the logo beside the Menu button.
-                At 600px, I switched to a four-column grid and used
-                <code>grid-column</code> and <code>grid-row</code> to place
-                the title and tagline beside the logo, with the navigation
-                spanning the full width below. At 950px, the navigation moves
-                up into the top right corner as a row of tabs.
+                it's a two-column grid with the logo beside the Menu button. At
+                600px, I switched to a four-column grid and used
+                <code>grid-column</code> and <code>grid-row</code> to place the
+                title and tagline beside the logo, with the navigation spanning
+                the full width below. At 950px, the navigation moves up into the
+                top right corner as a row of tabs.
               </p>
               <figure class="case-figure">
                 <img
@@ -590,26 +766,84 @@ q::after {
                 <figcaption>Navigation tabs in the corner at 950px</figcaption>
               </figure>
             </div>
+
+            <div class="case-block reveal">
+              <h3>Planning for a Weather Service That's Down</h3>
+              <p>
+                Live data can fail, and a blank box would look broken. Each
+                request gives up after 10 seconds with an
+                <code>AbortController</code>. If the forecast fails, the card
+                falls back to the last saved copy, and if there isn't one, it
+                says the weather couldn't load and offers a Try Again button. I
+                tested it by faking a server error and a missing sea
+                temperature, to make sure each case looked intentional.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>"8.0 Hours Ahead of You"</h3>
+              <p>
+                While taking screenshots, I noticed the card sometimes said "8.0
+                hours" instead of "8 hours." The code compared Palma's clock
+                time, without seconds, to the exact current time, with seconds.
+                Past 30 seconds into a minute, the difference rounded to 59
+                minutes instead of 60, which made it 7.98 hours. Time zones
+                always move in 15-minute steps, so the fix rounds to the nearest
+                15 minutes.
+              </p>
+              <pre
+                class="case-code"
+              ><code>return Math.round(differenceInMs / 900000) * 15;</code></pre>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Styles Written for Something Else</h3>
+              <p>
+                The original stylesheet styles every <code>li</code> as a teal
+                navigation tab, every <code>input</code> at 90% width with thick
+                padding, and every <code>fieldset</code> as a flex row on wider
+                screens. The forecast days, the number boxes, and the budget
+                slider all picked those styles up. Rather than change the
+                original CSS, I gave the new pieces more specific selectors,
+                like <code>.forecast .forecast-day</code> and
+                <code>#trip .stepper input</code>.
+              </p>
+            </div>
+
+            <div class="case-block reveal">
+              <h3>Full-Size Photos From a Picture Element</h3>
+              <p>
+                The wide photo uses <code>&lt;picture&gt;</code> to serve a
+                smaller crop to phones. The lightbox reads the
+                <code>&lt;img&gt;</code> tag's own <code>src</code>, which is
+                always the full-size photo, so phones still get the big version
+                when they open it. Wrapping that photo in a button also took it
+                out of its two-column span in the grid, so the button gets a
+                class that spans both columns instead.
+              </p>
+            </div>
           </div>
         </section>
 
-        <!-- 06. Results -->
+        <!-- 07. Results -->
         <section
-          class="section section-alt case-section"
+          class="section case-section"
           id="results"
           aria-labelledby="resultsHeading"
         >
           <div class="wrap case-body">
             <h2 class="section-heading reveal" id="resultsHeading">
-              <span class="section-index">06.</span>Results &amp; Looking Back
+              <span class="section-index">07.</span>Results &amp; Looking Back
             </h2>
 
             <div class="case-block reveal">
               <p>
                 The finished page works from 320px up and is live on GitHub
                 Pages. Splitting the work into stages meant I practiced
-                accessibility, SEO, and layout one at a time, and styling HTML
-                I couldn't change taught me to get the most out of selectors.
+                accessibility, SEO, layout, and JavaScript one at a time, and
+                styling HTML I couldn't change taught me to get the most out of
+                selectors. The JavaScript stage was the first time I worked with
+                live data from an API.
               </p>
             </div>
 
@@ -650,8 +884,8 @@ q::after {
               <ul>
                 <li>
                   Content, photos, the brand guide, and mockups were provided,
-                  along with the HTML file for the styled page. I wrote the
-                  HTML for the first stage, the head and heading fixes for the
+                  along with the HTML file for the styled page. I wrote the HTML
+                  for the first stage, the head and heading fixes for the
                   second, and all of the CSS.
                 </li>
               </ul>
@@ -690,10 +924,9 @@ q::after {
           </div>
         </div>
       </section>
+    </main>
 
-  </main>
-
-   <!-- Footer -->
+    <!-- Footer -->
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <p>&copy; <span id="year"></span> Sebastian Meza-Torres</p>
@@ -705,6 +938,6 @@ q::after {
       id="backToTop"
       aria-label="Back to Top"
     ></button>
-<script src="js/index.js"></script>
-</body>
+    <script src="js/index.js"></script>
+  </body>
 </html>
